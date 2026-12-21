@@ -1,6 +1,6 @@
 slug: art-en-dulces
 estado: revision
-iteracion: 1
+iteracion: 2
 generado: 2026-12-21
 generado_por: Hermes
 entregable: out/index.html
@@ -13,14 +13,23 @@ imagenes:
   - {archivo: assets/foto-01.jpg, uso: seccion-la-reposteria, nota: "original de 150x150 px; se muestra a 92 px en un círculo"}
 huecos:
   - "Portada: marco en arco marcado «Foto de tarta por confirmar»"
-  - "Galería: tres marcos marcados «Foto de tarta por confirmar»"
+  - "Galería: tres marcos marcados «Foto de tarta por confirmar» (etiquetas Cumpleaños / Detalle / Celebración)"
   - "No se ha generado ninguna imagen; los enlaces a publicaciones de Instagram quedan en la ficha para conseguir originales."
 decisiones:
   - "Sin logotipo: el nombre va en Instrument Serif con punto rosa."
   - "El rosa de marca (#D96C8A) queda para acentos y bordes; texto y botones usan una variante oscura #A84365 (5,47:1 sobre el fondo)."
-  - "Los huecos de foto son marcos con borde discontinuo, marcados como pendientes, para que se vea la maqueta sin inventar fotos."
-marca_agua: "diagonal tenue «Diseño preliminar · Huluppu» + sello en esquina"
+marca_agua: "diagonal «Diseño preliminar · Huluppu» al 0,12 + sello en esquina 11 px / 0,82"
+cambios_v2:
+  - "Hero móvil reordenado: titular → arco → entrada/CTA/línea de zona; titular a 44 px y arco de 1,08:1 (medido: h1 141-275, arco 295-597, CTA 752-808 en 390×844)."
+  - "Marca de agua a 0,12 y sello a 11 px / 0,82 en dos líneas, sin solapar el CTA."
+  - "Ruta WhatsApp aclarada: CTA por Instagram; el servicio remite a pedir el WhatsApp por Instagram."
+  - "Copy suavizado: «Los encargos se hacen por Instagram: cuenta la idea y la fecha» y «Cuéntanos la temática, los colores, para cuántos es y la fecha»."
+  - "Etiqueta «Tarta de tres pisos» → «Cumpleaños»."
+  - "Un solo «Precios por confirmar» en la sección de encargos en vez de tres marcas."
+  - "Huecos de galería más panorámicos en móvil (4:3) para acortar la página."
+cambios_pendientes:
+  - "Verificación visual de Muse de la iteración 2."
 pendiente_confirmar:
   - "Fotos de tartas (4 huecos)"
   - "Precios de los tres servicios"
-revision_muse: pendiente
+revision_muse: iteracion 2 pendiente

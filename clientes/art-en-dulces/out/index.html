@@ -47,17 +47,22 @@ section{padding-block:clamp(56px,7.5vw,104px)}
 @media(min-width:880px){.cab nav{display:flex}}
 
 /* hero */
-.hero .rej{display:grid;gap:34px}
-.hero h1{font-size:clamp(52px,13.5vw,104px);line-height:.92;letter-spacing:-.02em;max-width:11ch}
+.hero .rej{display:grid;gap:0}
+.hero h1{font-size:clamp(44px,12.2vw,104px);line-height:.94;letter-spacing:-.02em;max-width:11ch;margin-bottom:20px}
 .hero h1 em{font-style:italic}
-.hero .entrada{font-size:clamp(17px,4.4vw,20px);color:var(--gris);max-width:42ch;margin-top:22px}
-.hero .dato{font-size:13.5px;letter-spacing:.02em;color:var(--gris);margin-top:26px;padding-top:14px;border-top:1px solid var(--linea)}
-.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:26px}
+.hero .entrada{font-size:clamp(17px,4.4vw,20px);color:var(--gris);max-width:42ch}
+.hero .dato{font-size:13.5px;letter-spacing:.02em;color:var(--gris);margin-top:22px;padding-top:14px;border-top:1px solid var(--linea)}
+.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:22px}
 .btn{display:inline-block;background:var(--rosa-osc);color:#FFF8F6;text-decoration:none;font-weight:600;font-size:16px;padding:15px 24px;border-radius:999px}
 .btn:hover{background:#8C3452}
 .enlace{font-weight:500;font-size:15.5px;color:var(--rosa-osc);text-decoration:underline;text-underline-offset:4px}
 @media(min-width:900px){
-  .hero .rej{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(40px,5vw,80px);align-items:center}
+  .hero .rej{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);grid-template-areas:"t f" "e f" "a f" "d f";column-gap:clamp(40px,5vw,80px);align-items:center}
+  .hero h1{grid-area:t;margin-bottom:0}
+  .hero .hueco{grid-area:f;aspect-ratio:3/4}
+  .hero .entrada{grid-area:e;margin-top:20px}
+  .hero .acciones{grid-area:a;margin-top:24px}
+  .hero .dato{grid-area:d;margin-top:26px}
 }
 
 /* huecos de foto (pendientes de originales) */
@@ -67,8 +72,7 @@ section{padding-block:clamp(56px,7.5vw,104px)}
   display:grid;place-items:center;text-align:center;padding:22px;border-radius:8px}
 .hueco span{font-family:var(--serif);font-style:italic;font-size:clamp(18px,3vw,23px);color:var(--rosa-osc);line-height:1.15;max-width:15ch}
 .hueco small{display:block;font-family:var(--sans);font-style:normal;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--gris);margin-top:10px}
-.hero .hueco{aspect-ratio:4/5;border-radius:260px 260px 10px 10px}
-@media(min-width:900px){.hero .hueco{aspect-ratio:3/4}}
+.hero .hueco{aspect-ratio:1.08/1;border-radius:260px 260px 10px 10px;margin-bottom:22px}
 
 /* la repostería */
 .reposteria{background:var(--rosa-claro)}
@@ -94,19 +98,17 @@ section{padding-block:clamp(56px,7.5vw,104px)}
 @media(min-width:760px){
   .lista li{grid-template-columns:minmax(0,1fr) auto;column-gap:36px;align-items:baseline;padding:28px 0}
   .lista h3{grid-column:1;grid-row:1}
-  .lista .precio{grid-column:2;grid-row:1;text-align:right}
   .lista p{grid-column:1;grid-row:2}
 }
 
 /* tartas (galería de huecos) */
-.tartas .rej{display:grid;gap:22px;margin-top:34px}
-.tartas .h1{aspect-ratio:4/5}
-.tartas .h2{aspect-ratio:3/4;align-self:end}
-.tartas .h3{aspect-ratio:1/1}
+.tartas .rej{display:grid;gap:20px;margin-top:30px}
+.tartas .hueco{aspect-ratio:4/3}
 @media(min-width:820px){
   .tartas .rej{grid-template-columns:1.05fr .75fr .95fr;gap:clamp(20px,3vw,40px);align-items:start}
-  .tartas .h2{margin-top:14%}
-  .tartas .h3{margin-top:7%}
+  .tartas .h1{aspect-ratio:4/5}
+  .tartas .h2{aspect-ratio:3/4;margin-top:14%}
+  .tartas .h3{aspect-ratio:1/1;margin-top:7%}
 }
 
 /* cierre */
@@ -131,8 +133,9 @@ section{padding-block:clamp(56px,7.5vw,104px)}
 
 /* marca de agua */
 .agua{position:fixed;inset:0;z-index:60;pointer-events:none;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='300'%3E%3Ctext x='20' y='170' transform='rotate(-24 280 150)' font-family='Inter,Arial,sans-serif' font-size='15' letter-spacing='1' fill='%233A2430' fill-opacity='0.075'%3EDise%C3%B1o%20preliminar%20%C2%B7%20Huluppu%3C/text%3E%3C/svg%3E")}
-.sello{position:fixed;right:10px;bottom:10px;z-index:61;pointer-events:none;background:rgba(58,36,48,.42);color:#FFF8F6;font:600 9.5px/1 var(--sans);letter-spacing:.04em;padding:6px 9px;border-radius:999px;opacity:.62}
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='300'%3E%3Ctext x='20' y='170' transform='rotate(-24 280 150)' font-family='Inter,Arial,sans-serif' font-size='15' letter-spacing='1' fill='%233A2430' fill-opacity='0.12'%3EDise%C3%B1o%20preliminar%20%C2%B7%20Huluppu%3C/text%3E%3C/svg%3E")}
+.sello{position:fixed;right:10px;bottom:10px;z-index:61;pointer-events:none;background:rgba(58,36,48,.62);color:#FFF8F6;font:600 11px/1.25 var(--sans);letter-spacing:.02em;padding:7px 10px;border-radius:10px;opacity:.82;text-align:center;max-width:104px}
+.sello span{display:block}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -153,18 +156,16 @@ section{padding-block:clamp(56px,7.5vw,104px)}
 
 <section class="hero">
   <div class="wrap rej">
-    <div>
-      <h1>Donde el arte se convierte en <em>dulce</em></h1>
-      <p class="entrada">Tartas personalizadas en Las Palmas de Gran Canaria, hechas a medida para que tu celebración se recuerde también en las fotos.</p>
-      <div class="acciones">
-        <a class="btn" href="https://ig.me/m/artendulces">Cuéntanos tu idea</a>
-        <a class="enlace" href="#encargos">Ver qué se puede encargar</a>
-      </div>
-      <p class="dato">Martínez de Escobar, Las Palmas de Gran Canaria · Encargos por Instagram y WhatsApp</p>
-    </div>
+    <h1>Donde el arte se convierte en <em>dulce</em></h1>
     <div class="hueco" role="img" aria-label="Hueco reservado para la foto principal de una tarta">
       <div><span>Foto de tarta por confirmar</span><small>Portada</small></div>
     </div>
+    <p class="entrada">Tartas personalizadas en Las Palmas de Gran Canaria, hechas a medida para que tu celebración se recuerde también en las fotos.</p>
+    <div class="acciones">
+      <a class="btn" href="https://ig.me/m/artendulces">Cuéntanos tu idea</a>
+      <a class="enlace" href="#encargos">Ver qué se puede encargar</a>
+    </div>
+    <p class="dato">Martínez de Escobar, Las Palmas de Gran Canaria · Encargos por Instagram</p>
   </div>
 </section>
 
@@ -177,29 +178,26 @@ section{padding-block:clamp(56px,7.5vw,104px)}
     <div class="texto">
       <h2>Pastelería creativa, hecha a medida</h2>
       <p style="margin-top:20px">Cada creación se adapta a la temática, los colores y la historia de quien celebra.</p>
-      <p>Por eso no hay dos tartas iguales: se piensa contigo, se diseña para tu ocasión y se hace por encargo.</p>
+      <p>Los encargos se hacen por Instagram: cuenta la idea y la fecha.</p>
     </div>
   </div>
 </section>
 
 <section class="wrap servicios" id="encargos">
   <h2>Qué se puede encargar</h2>
-  <p class="nota">Repostería creativa para cumpleaños y celebraciones. Los pedidos y la disponibilidad se consultan por Instagram o WhatsApp.</p>
+  <p class="nota">Repostería creativa para cumpleaños y celebraciones. Los pedidos se consultan por Instagram. Precios por confirmar.</p>
   <ul class="lista">
     <li>
       <h3>Tartas personalizadas</h3>
-      <span class="precio">Precio a confirmar</span>
       <p>Tartas de diseño para cumpleaños y celebraciones, temáticas y a medida.</p>
     </li>
     <li>
       <h3>Dulces y salados</h3>
-      <span class="precio">Precio a confirmar</span>
       <p>Repostería creativa y bocados para celebraciones.</p>
     </li>
     <li>
       <h3>Encargos por WhatsApp</h3>
-      <span class="precio">Precio a confirmar</span>
-      <p>Pedidos y consulta de disponibilidad por WhatsApp, escribiendo desde Instagram.</p>
+      <p>Pide el WhatsApp por Instagram y hacemos el encargo por ahí.</p>
     </li>
   </ul>
 </section>
@@ -207,7 +205,7 @@ section{padding-block:clamp(56px,7.5vw,104px)}
 <section class="wrap tartas" id="tartas">
   <h2>Algunas ideas</h2>
   <div class="rej">
-    <div class="hueco h1" role="img" aria-label="Hueco reservado para una foto de tarta"><div><span>Foto de tarta por confirmar</span><small>Tarta de tres pisos</small></div></div>
+    <div class="hueco h1" role="img" aria-label="Hueco reservado para una foto de tarta"><div><span>Foto de tarta por confirmar</span><small>Cumpleaños</small></div></div>
     <div class="hueco h2" role="img" aria-label="Hueco reservado para una foto de tarta"><div><span>Foto de tarta por confirmar</span><small>Detalle</small></div></div>
     <div class="hueco h3" role="img" aria-label="Hueco reservado para una foto de tarta"><div><span>Foto de tarta por confirmar</span><small>Celebración</small></div></div>
   </div>
@@ -217,7 +215,7 @@ section{padding-block:clamp(56px,7.5vw,104px)}
   <div class="wrap">
     <div>
       <h2>Cuéntanos tu idea</h2>
-      <p>La temática, los colores, para cuántos es y la fecha. Te contestamos con disponibilidad y presupuesto.</p>
+      <p>Cuéntanos la temática, los colores, para cuántos es y la fecha.</p>
     </div>
     <a class="btn-crema" href="https://ig.me/m/artendulces">Escríbenos por Instagram</a>
   </div>
@@ -245,6 +243,6 @@ section{padding-block:clamp(56px,7.5vw,104px)}
 </footer>
 
 <div class="agua" aria-hidden="true"></div>
-<div class="sello" aria-hidden="true">Diseño preliminar · Huluppu</div>
+<div class="sello" aria-hidden="true"><span>Diseño preliminar</span><span>Huluppu</span></div>
 </body>
 </html>
