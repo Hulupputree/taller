@@ -20,3 +20,8 @@ Nota: sigue siendo la pieza más débil del piloto por falta de fotos de tartas;
 4. **Suavizar dos promesas no fichadas.** «Te contestamos con disponibilidad y presupuesto» y «se piensa contigo, se diseña para tu ocasión» son copy nuevo que compromete al negocio. Déjalas en tono de propuesta («cuéntanos la fecha y la idea») o márcalas en `estado.yml` como pendientes de confirmar con la repostera.
 5. **Etiquetas de los huecos de galería.** «Tarta de tres pisos» promete una foto concreta que aún no tenemos en `assets/`; usa etiquetas genéricas («Cumpleaños», «Detalle», «Celebración») hasta que lleguen los originales.
 6. **«Precio a confirmar» tres veces resta acabado.** Deja una sola nota («Precios por confirmar») o ninguna marca por fila; los precios pendientes ya quedan en `estado.yml`.
+
+## Verificación visual (capturas móvil 390×844 y escritorio 1280×900)
+
+7. **Arco de portada demasiado alto en móvil.** Además de asomar en el primer pantallazo (punto 1), el hueco en arco ocupa casi una pantalla entera de rosa vacío y los tres huecos de galería hacen la página muy larga sin contenido. Reduce la altura del arco en móvil (~320–360 px) y la de los huecos de galería (proporción más panorámica), manteniendo la marca «Foto de tarta por confirmar». En escritorio la composición texto + arco funciona.
+8. **Sello fijo: que no tape el CTA al hacer scroll.** Al subirlo a 11 px (punto 2) comprueba que no cubre «Cuéntanos tu idea» / «Escríbenos por Instagram» en móvil.
