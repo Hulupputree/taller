@@ -1,0 +1,28 @@
+slug: zen-by-mijin
+estado: revision
+iteracion: 1
+generado: 2026-12-21
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 329
+fuentes:
+  - "Instrument Serif 400 (normal + italic) incrustada"
+  - "DM Sans 400-600 incrustada"
+imagenes:
+  - {archivo: assets/foto-06.jpg, uso: hero, nota: "interior del salón, 360x360 mostrada a máx. 380 px"}
+  - {archivo: assets/foto-01.jpg, uso: seccion-el-salon}
+  - {archivo: assets/foto-02.jpg, uso: resultados, nota: "mostrada a 220 px máx. por llevar texto quemado"}
+  - {archivo: assets/foto-03.jpg, uso: resultados}
+  - {archivo: assets/foto-04.jpg, uso: resultados}
+  - {archivo: assets/foto-05.jpg, uso: resultados}
+decisiones:
+  - "Sin logotipo: el logo.jpg es foto de perfil con camiseta ZEN, no se usa; la marca va en Instrument Serif."
+  - "foto-02 a foto-05 se muestran pequeñas (máx. 220 px) en Resultados, como permite la ficha, para que los textos de redes quemados no se lean; originales intactos."
+  - "Precios: alisado coreano sin cifra («según largo y densidad · por confirmar»); balayage y babylights «desde 200 € · por confirmar»; corte desde 25 € y valoración 10 € tal como constan."
+  - "No se usa la nota de Google; sin horarios, dirección exacta ni teléfono; CTA a ig.me y Booksy mencionado solo como reserva."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» color #8F8370 al 0,14 + sello 11 px / 0,82 en dos líneas"
+pendiente_confirmar:
+  - "Precios de alisado, balayage y babylights (Booksy, promoción observada)"
+  - "Fotos en mayor resolución y sin textos de redes"
+revision_muse: pendiente
