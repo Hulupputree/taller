@@ -1,0 +1,52 @@
+slug: art-en-dulces
+nombre: "Art en Dulces"
+sector: "Pastelería creativa / tartas personalizadas"
+zona: "Martínez de Escobar, Las Palmas de Gran Canaria"
+web_actual: "Sin web propia localizada; pedidos por WhatsApp desde Instagram"
+contacto:
+  persona: ""
+  dm: "@artendulces"
+idioma: es
+
+marca:
+  colores:
+    primario: "#D96C8A"
+    tinta: "#3A2430"
+    fondo: "#FFF8F6"
+  fuentes: []
+  logo: "por confirmar (la foto de perfil es de la repostera, no un logotipo; usar el nombre en tipografía elegante)"
+  claim: "Donde el arte se convierte en dulce"
+
+servicios:
+  - nombre: "Tartas personalizadas"
+    descripcion: "Tartas de diseño para cumpleaños y celebraciones, temáticas y a medida."
+    precio: "por confirmar"
+  - nombre: "Dulces y salados"
+    descripcion: "Repostería creativa y bocados para celebraciones."
+    precio: "por confirmar"
+  - nombre: "Encargos por WhatsApp"
+    descripcion: "Pedidos y consulta de disponibilidad por WhatsApp."
+    precio: "por confirmar"
+
+textos:
+  portada_titulo: "Donde el arte se convierte en dulce"
+  portada_entrada: "Tartas personalizadas en Las Palmas de Gran Canaria, hechas a medida para que tu celebración se recuerde también en las fotos."
+  sobre: "Pastelería creativa especializada en tartas de diseño: cada creación se adapta a la temática, los colores y la historia de quien celebra."
+  cta: "Cuéntanos tu idea y encarga tu tarta"
+
+fotos:
+  - archivo: assets/foto-01.jpg
+    pie: "La repostera de Art en Dulces"
+    uso: sobre
+  # PENDIENTE: fotos de tartas no descargables con el conector de Instagram (no devuelve URLs de medios).
+  # Publicaciones reales de referencia para conseguirlas: instagram.com/p/DhLIhEMi9_m (tarta rosa de tres pisos),
+  # instagram.com/p/DhLIPZ1i1-L, instagram.com/p/DhLH78wCcDA, instagram.com/p/DgZuauZRbyn, instagram.com/p/DgIZAi9xVVg.
+  # Hermes: si no hay fotos de tartas en assets/, deja huecos marcados «foto de tarta por confirmar», no generes imágenes.
+
+notas_muse: >
+  Diseño preliminar premium, responsive móvil primero, una sola página HTML autocontenida.
+  Marca de agua diagonal suave «Diseño preliminar · Huluppu» sobre la página, que no tape el contenido.
+  No inventar datos: precios, horarios o servicios que no consten en esta ficha van como «por confirmar» o se omiten.
+  CTA genérico a Instagram/WhatsApp sin número de teléfono. El precio de la web de Huluppu NO va en la página del negocio.
+  Fotos reales de assets/, sin generar imágenes. Legible sin zoom en móvil; titular y foto de portada en el primer pantallazo.
+estado: ficha
