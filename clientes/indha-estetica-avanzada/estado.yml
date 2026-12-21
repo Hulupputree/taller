@@ -1,30 +1,35 @@
 slug: indha-estetica-avanzada
 estado: revision
-iteracion: 1
+iteracion: 2
 generado: 2026-12-21
 generado_por: Hermes
 entregable: out/index.html
 autocontenido: true
-peso_kb: 329
+peso_kb: 269
 fuentes:
   - "Cormorant Garamond 400-600 (normal + italic) incrustada"
   - "Inter 400-600 incrustada"
 imagenes:
-  - {archivo: assets/derivados/logo-indha.png, uso: cabecera, nota: "derivado del logo.jpg (recorte 11,50-138,92 y alfa por luminancia, tinta #2E3833); original intacto"}
-  - {archivo: assets/foto-01.jpg, uso: hero}
-  - {archivo: assets/foto-02.jpg, uso: resultados, nota: "comparativa, mostrada a ~160-190 px"}
-  - {archivo: assets/foto-03.jpg, uso: resultados}
+  - {archivo: assets/derivados/logo-indha.png, uso: cabecera, nota: "127x42 con alfa; se muestra a 91x30 respetando proporción"}
+  - {archivo: assets/derivados/hero.jpg, uso: hero, nota: "derivado de assets/foto-01.jpg recortado 120,0-470,270 (profesional y utensilio, sin el brazo en primer plano)"}
+  - {archivo: assets/foto-02.jpg, uso: resultados, nota: "una de tres comparativas, máx. 165 px"}
   - {archivo: assets/foto-04.jpg, uso: resultados}
-  - {archivo: assets/foto-05.jpg, uso: resultados}
   - {archivo: assets/foto-06.jpg, uso: resultados}
 decisiones:
-  - "Comparativas 02-06 pequeñas en una sección propia de fotos del centro, nunca como portada, como pedía la ficha; pies acortados a zona tratada."
-  - "Sage #7D8F7A queda para filetes y acentos; texto y botones usan #5C6E58 (4,87:1 sobre crema)."
-  - "Se dice «dentro de Salon Blanc» en cabecera, hero, cierre y pie; sin lenguaje médico absoluto ni promesa de resultados."
-  - "Precios mostrados como orientativos de Booksy con nota; el bono de lipedema marcado «por confirmar»."
-marca_agua: "diagonal «Diseño preliminar · Huluppu» color #6F7A6E al 0,14 + sello 11 px / 0,82 en dos líneas"
+  - "Comparativas reducidas a tres (piernas, espalda y lumbar, posterior), pequeñas (máx. 165 px) y con pies de zona; nunca portada."
+  - "Sage #7D8F7A solo en filetes y acentos; texto y botones en #5C6E58 (4,87:1 sobre crema)."
+  - "«Dentro de Salon Blanc» en cabecera, hero, cierre y pie; sin promesas de resultados ni lenguaje médico absoluto."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» #6F7A6E al 0,18 + sello compacto 9,5 px / 0,88 en tres líneas"
+cambios_v2:
+  - "Logo indha: corregida la deformación (align-self:flex-start, width:auto, max-width 170 px); medido 91x30 sobre original 127x42 (proporción 3,02 vs 3,03)."
+  - "Hero: derivado assets/derivados/hero.jpg (recorte 120,0-470,270 de foto-01) más cerrado al profesional y el utensilio; original intacto."
+  - "Comparativas: de cinco a tres, más pequeñas (máx. 165 px) y con pies discretos de zona."
+  - "Marca de agua diagonal a 0,18."
+  - "Sello compacto (56x45) en esquina inferior derecha; en escritorio queda fuera de la columna (x 1201-1257 sobre contenedor que acaba en 1200) y no solapa precios ni CTA (comprobado con rects de glifos a 390 y 1280)."
+cambios_pendientes:
+  - "Verificación visual de Muse de la iteración 2."
 pendiente_confirmar:
   - "Precio del bono de lipedema (280-290 € según Booksy) y confirmación del resto de tarifas"
   - "Logo original en mejor resolución (el actual es 150x150)"
-  - "Datos de contacto: horarios, dirección exacta y teléfono no constan"
-revision_muse: pendiente
+  - "Horarios, dirección exacta y teléfono no constan"
+revision_muse: iteracion 2 pendiente
