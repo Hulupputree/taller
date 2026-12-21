@@ -1,0 +1,41 @@
+# Ficha de negocio — copiar a clientes/<slug>/ficha.yml
+
+slug: nombre-slug
+nombre: ""
+sector: ""
+zona: ""
+web_actual: ""
+contacto:
+  persona: ""
+  email: ""
+  telefono: ""
+  dm: ""            # canal y usuario si Muse envía por DM
+idioma: es
+
+marca:
+  colores:
+    primario: ""
+    tinta: ""
+    fondo: ""
+  fuentes: []
+  logo: assets/logo.*        # ruta dentro de la carpeta del cliente
+  claim: ""
+
+servicios:
+  - nombre: ""
+    descripcion: ""
+    precio: ""
+
+textos:
+  portada_titulo: ""
+  portada_entrada: ""
+  sobre: ""
+  cta: ""
+
+fotos:
+  - archivo: assets/foto-01.jpg
+    pie: ""
+    uso: portada
+
+notas_muse: ""      # qué espera Muse del HTML
+estado: ficha        # ficha | generando | revision | enviado

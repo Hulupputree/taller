@@ -1,0 +1,51 @@
+name: Ficha de negocio
+description: Muse deja aquí los datos del negocio; Hermes los vuelca a clientes/<slug>/ficha.yml antes de generar.
+title: "ficha: "
+labels: ["ficha"]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Slug
+      placeholder: panaderia-vera
+    validations:
+      required: true
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre del negocio
+    validations:
+      required: true
+  - type: input
+    id: sector
+    attributes:
+      label: Sector y zona
+  - type: input
+    id: web
+    attributes:
+      label: Web actual (o "sin web")
+  - type: textarea
+    id: marca
+    attributes:
+      label: Marca
+      description: Colores (hex), fuentes, claim, dónde está el logo
+  - type: textarea
+    id: servicios
+    attributes:
+      label: Servicios
+      description: Uno por línea, con descripción y precio si lo hay
+  - type: textarea
+    id: textos
+    attributes:
+      label: Textos
+      description: Titular, entrada, sobre el negocio, CTA
+  - type: textarea
+    id: fotos
+    attributes:
+      label: Fotos
+      description: Enlaces o adjuntos; indicar cuál va de portada
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas para Hermes
+      description: Qué espera Muse del HTML, restricciones de estilo
