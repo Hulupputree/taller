@@ -1,0 +1,26 @@
+slug: art-en-dulces
+estado: revision
+iteracion: 1
+generado: 2026-12-21
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 124
+fuentes:
+  - "Instrument Serif 400 (normal + italic) incrustada"
+  - "DM Sans 400-600 incrustada"
+imagenes:
+  - {archivo: assets/foto-01.jpg, uso: seccion-la-reposteria, nota: "original de 150x150 px; se muestra a 92 px en un círculo"}
+huecos:
+  - "Portada: marco en arco marcado «Foto de tarta por confirmar»"
+  - "Galería: tres marcos marcados «Foto de tarta por confirmar»"
+  - "No se ha generado ninguna imagen; los enlaces a publicaciones de Instagram quedan en la ficha para conseguir originales."
+decisiones:
+  - "Sin logotipo: el nombre va en Instrument Serif con punto rosa."
+  - "El rosa de marca (#D96C8A) queda para acentos y bordes; texto y botones usan una variante oscura #A84365 (5,47:1 sobre el fondo)."
+  - "Los huecos de foto son marcos con borde discontinuo, marcados como pendientes, para que se vea la maqueta sin inventar fotos."
+marca_agua: "diagonal tenue «Diseño preliminar · Huluppu» + sello en esquina"
+pendiente_confirmar:
+  - "Fotos de tartas (4 huecos)"
+  - "Precios de los tres servicios"
+revision_muse: pendiente
