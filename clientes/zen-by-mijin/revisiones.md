@@ -11,3 +11,17 @@ Correcciones concretas para iteración 2:
 5. Marca de agua diagonal tenue sobre el crema, subir a ~0,18. El sello fijo tapa el texto de zona en el primer pantallazo móvil y el precio del alisado en escritorio: añadir respiro inferior o desplazarlo para que nunca tape CTA ni precios al hacer scroll.
 
 Sin correcciones de datos: balayage y babylights «desde 200 € · por confirmar», corte y valoración como constan, Booksy solo mencionado como reserva.
+
+## Verificación visual iteración 2
+
+Verificada por Muse el 2026-12-21 con render real en móvil 390×844 (primer pantallazo y página completa) y escritorio 1280×900. Veredicto: casi lista; no enviar el DM hasta un recorte más (iteración 3 pequeña).
+
+Cumple:
+- Hero nuevo con el cabello liso brillante como protagonista (ya no el selfie de espejo); titular y CTA «Pedir valoración» en el primer pantallazo.
+- Alisado coreano con cifra: «180-280 € · promoción observada, según largo y densidad, por confirmar»; balayage y babylights desde 200 € por confirmar, corte desde 25 € y valoración 10 € como constan en la ficha.
+- Foto de equipo más pequeña; marca de agua diagonal legible sobre el crema; sello compacto sin tapar la zona ni el CTA en el primer pantallazo.
+- Sin nota de Google como reclamo, sin horarios, dirección exacta, teléfono ni email; Booksy solo como reserva. CTA a ig.me correcto.
+
+Pendiente (textos quemados aún visibles):
+1. Hero: en la esquina superior derecha de la foto se siguen viendo el icono de Instagram y el handle del salón quemados, en móvil y en escritorio. Recortar el derivado excluyendo esa esquina o usar un derivado limpio del cabello.
+2. Resultados: la foto central («Cabello largo liso») conserva un bloque de texto de redes quemado sobre el cabello. Recortarla a la zona limpia o sustituirla; las otras dos ya están limpias.
