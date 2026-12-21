@@ -1,0 +1,56 @@
+slug: trattoria-calabre
+nombre: "Trattoria Pizzería Calabrè"
+sector: "Restaurante italiano, trattoria y pizzería con horno de leña"
+zona: "Mesa y López / Guanarteme, Las Palmas de Gran Canaria"
+web_actual: "Sin web propia localizada; Instagram figura como website y las reservas van por mensajería"
+contacto:
+  persona: ""
+  dm: "@trattoriacalabr_e"
+idioma: es
+marca:
+  colores:
+    primario: "#A63A2A"
+    tinta: "#211712"
+    fondo: "#FFF8EE"
+  fuentes: ["serif editorial para titulares", "sans humanista para texto"]
+  logo: assets/logo.jpg
+  claim: "Trattoria, pizzería e italiano con horno de leña"
+servicios:
+  - nombre: "Pizza al horno de leña"
+    descripcion: "Pizza napolitana como producto protagonista."
+    precio: "por confirmar"
+  - nombre: "Pasta fresca"
+    descripcion: "Platos de pasta de la casa."
+    precio: "17-30 € (orientativo, por confirmar)"
+  - nombre: "Entrantes para compartir"
+    descripcion: "Entrantes italianos para abrir mesa."
+    precio: "19-28 € (orientativo, por confirmar)"
+  - nombre: "Degustación Calabrè"
+    descripcion: "Degustación de entrantes para 4 personas."
+    precio: "50 € (orientativo, por confirmar)"
+  - nombre: "Sala privada y eventos"
+    descripcion: "Espacio para celebraciones y grupos."
+    precio: "por confirmar"
+textos:
+  portada_titulo: "Calabria se hornea en Las Palmas"
+  portada_entrada: "Pizza y pasta italiana con horno de leña, en la zona de Mesa y López."
+  sobre: "Una trattoria con mucha comunidad detrás: carta, sala privada para eventos y reserva directa merecen una página propia, no solo Instagram."
+  cta: "Reservar mesa"
+fotos:
+  - archivo: assets/foto-01.jpg
+    pie: "Horno de leña dorado encendido"
+    uso: portada
+  - archivo: assets/foto-02.jpg
+    pie: "Albóndigas en salsa en la mesa"
+    uso: carta
+  - archivo: assets/foto-03.jpg
+    pie: "Pizza servida en tabla"
+    uso: carta
+  - archivo: assets/foto-04.jpg
+    pie: "Pizza con tomate, mozzarella y albahaca"
+    uso: seccion-pizza
+  - archivo: assets/foto-05.jpg
+    pie: "Plato de pasta en plato terracota"
+    uso: seccion-pasta
+notas_muse: "Diseño preliminar premium, móvil primero, marca de agua diagonal suave «Diseño preliminar · Huluppu» visible sin tapar contenido. assets/logo.jpg es foto de perfil del propietario con una pizza, NO un logotipo: usar el nombre en tipografía y esa foto solo como retrato en la sección sobre si encaja. foto-02, foto-03 y foto-05 son capturas verticales con barra de estado del móvil: recortar en derivados a la zona del plato, sin tocar originales. No inventar horarios, dirección exacta, teléfono ni email; zona solo. Precios orientativos de directorios/delivery: marcarlos como por confirmar antes de publicar o mostrarlos con esa cautela. CTA genérico a Instagram (ig.me) sin datos personales. Destacar horno de leña, carta y sala privada/eventos."
+estado: ficha
