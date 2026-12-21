@@ -19,3 +19,8 @@ Veredicto: base aprobada, no rehacer. Aplicar los cambios numerados y subir iter
 4. **Cierre: no prometer horarios.** «Te contamos cómo empezar: horarios, grupos y bonos» promete unos horarios que no constan en la ficha (solo lunes a viernes). Deja «te contamos cómo probar una clase», como el CTA de la ficha.
 5. **«Precio a confirmar» tres veces resta acabado.** Deja una sola nota («Precios por confirmar») o ninguna marca por fila; los precios pendientes ya quedan en `estado.yml`.
 6. **Peso: bajar de 1.106 KB a menos de ~800 KB.** Recomprime los derivados (la foto del centro incrustada pesa ~200 KB) a ancho móvil sin perder nitidez. Y en la cabecera, valora el nombre completo «El Árbol Centro de Yoga» para que la captura se reconozca al instante; ahora pone «El Árbol» + subtítulo.
+
+## Verificación visual (capturas móvil 390×844 y escritorio 1280×900)
+
+7. **Sello fijo solapado con el CTA en móvil.** En la captura 390×844 el sello «Diseño preliminar · Huluppu» queda pegado/tapando el borde del botón «Escríbenos «INFO»». Al subirlo a 11 px (punto 2), desplázalo o reduce su ancho para que nunca cubra el botón principal al hacer scroll.
+8. **Escritorio: mantener tal cual.** El hero partido texto/foto en 1280×900 se ve premium y legible; los cambios de hero son solo para móvil (punto 1).
