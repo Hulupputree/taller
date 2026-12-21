@@ -24,3 +24,16 @@ Veredicto: base aprobada, no rehacer. Aplicar los cambios numerados y subir iter
 
 7. **Sello fijo solapado con el CTA en móvil.** En la captura 390×844 el sello «Diseño preliminar · Huluppu» queda pegado/tapando el borde del botón «Escríbenos «INFO»». Al subirlo a 11 px (punto 2), desplázalo o reduce su ancho para que nunca cubra el botón principal al hacer scroll.
 8. **Escritorio: mantener tal cual.** El hero partido texto/foto en 1280×900 se ve premium y legible; los cambios de hero son solo para móvil (punto 1).
+
+## Verificación visual iteración 2
+
+Verificado por Muse el 2026-12-21 con render real en móvil 390×844 (primer pantallazo y página completa) y escritorio 1280×900. Hermes sin cuota de visión: la comprobación visual la hace Muse.
+
+- ✅ Hero móvil: foto, titular «Yoga y meditación para volver a ti», entrada y CTA «Escríbenos INFO» dentro del primer pantallazo.
+- ✅ Sello «Diseño preliminar · Huluppu» legible y sin solapar el botón principal.
+- ✅ «Material gratuito» en hero y en la lista de clases, como dice la ficha.
+- ✅ Marca de agua diagonal visible (0,12); cabecera con nombre completo «El Árbol Centro de Yoga».
+- ✅ Un solo «Precios por confirmar»; sin precios ni horarios inventados (solo «lunes a viernes»); sin email, teléfono ni dirección (solo zona y handle).
+- ✅ Fotos reales, sin desbordamiento horizontal en móvil, escritorio premium con hero partido.
+
+**Resultado: aprobado para captura de DM.** Sin correcciones para iteración 3.
