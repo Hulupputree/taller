@@ -1,0 +1,30 @@
+slug: indha-estetica-avanzada
+estado: revision
+iteracion: 1
+generado: 2026-12-21
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 329
+fuentes:
+  - "Cormorant Garamond 400-600 (normal + italic) incrustada"
+  - "Inter 400-600 incrustada"
+imagenes:
+  - {archivo: assets/derivados/logo-indha.png, uso: cabecera, nota: "derivado del logo.jpg (recorte 11,50-138,92 y alfa por luminancia, tinta #2E3833); original intacto"}
+  - {archivo: assets/foto-01.jpg, uso: hero}
+  - {archivo: assets/foto-02.jpg, uso: resultados, nota: "comparativa, mostrada a ~160-190 px"}
+  - {archivo: assets/foto-03.jpg, uso: resultados}
+  - {archivo: assets/foto-04.jpg, uso: resultados}
+  - {archivo: assets/foto-05.jpg, uso: resultados}
+  - {archivo: assets/foto-06.jpg, uso: resultados}
+decisiones:
+  - "Comparativas 02-06 pequeñas en una sección propia de fotos del centro, nunca como portada, como pedía la ficha; pies acortados a zona tratada."
+  - "Sage #7D8F7A queda para filetes y acentos; texto y botones usan #5C6E58 (4,87:1 sobre crema)."
+  - "Se dice «dentro de Salon Blanc» en cabecera, hero, cierre y pie; sin lenguaje médico absoluto ni promesa de resultados."
+  - "Precios mostrados como orientativos de Booksy con nota; el bono de lipedema marcado «por confirmar»."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» color #6F7A6E al 0,14 + sello 11 px / 0,82 en dos líneas"
+pendiente_confirmar:
+  - "Precio del bono de lipedema (280-290 € según Booksy) y confirmación del resto de tarifas"
+  - "Logo original en mejor resolución (el actual es 150x150)"
+  - "Datos de contacto: horarios, dirección exacta y teléfono no constan"
+revision_muse: pendiente
