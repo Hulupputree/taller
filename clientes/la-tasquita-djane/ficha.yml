@@ -1,0 +1,63 @@
+slug: la-tasquita-djane
+nombre: "La Tasquita D'Jane"
+sector: "Bar de tapas / cafetería restaurante"
+zona: "General Vives, Las Palmas de Gran Canaria"
+web_actual: "Sin web propia localizada; enlace de Instagram a Google Maps/Facebook"
+contacto:
+  persona: ""
+  dm: "@latasquitadejane"
+idioma: es
+
+marca:
+  colores:
+    primario: "#8A5A33"
+    tinta: "#241A12"
+    fondo: "#FBF6EE"
+  fuentes: []
+  logo: assets/logo.jpg
+  claim: "La mejor tortilla de Las Palmas"
+
+servicios:
+  - nombre: "Desayunos y menú del día"
+    descripcion: "Menú diferente cada día, para comer en el local o para llevar."
+    precio: "por confirmar"
+  - nombre: "Encargos de tortillas"
+    descripcion: "Sus famosas tortillas por encargo."
+    precio: "por confirmar"
+  - nombre: "Celebraciones y eventos privados"
+    descripcion: "Local en exclusiva para cumpleaños, reuniones y cenas de empresa, con picoteo y menús personalizados previa reserva."
+    precio: "por confirmar"
+
+textos:
+  portada_titulo: "La mejor tortilla de Las Palmas"
+  portada_entrada: "Desayunos, menú del día y encargos de tortilla en General Vives. Y si tienes algo que celebrar, el local entero para tu grupo."
+  sobre: "Una tasquita de barrio con trato cercano, cocina casera y una tortilla que ya es famosa en la ciudad. Cada día, un menú diferente; cada celebración, un presupuesto a medida."
+  cta: "Encarga tu tortilla o pide presupuesto para tu celebración"
+
+fotos:
+  - archivo: assets/foto-05.jpg
+    pie: "Fachada de La Tasquita D'Jane"
+    uso: portada
+  - archivo: assets/foto-02.jpg
+    pie: "Interior y barra del local"
+    uso: galeria
+  - archivo: assets/foto-03.jpg
+    pie: "Ensaladilla de la casa"
+    uso: galeria
+  - archivo: assets/foto-06.jpg
+    pie: "Calamares saharianos"
+    uso: galeria
+  - archivo: assets/foto-01.jpg
+    pie: "Entrada del local"
+    uso: galeria
+  - archivo: assets/foto-04.jpg
+    pie: "En cocina, dando la vuelta a la tortilla"
+    uso: galeria
+
+notas_muse: >
+  Diseño preliminar premium, responsive móvil primero, una sola página HTML autocontenida.
+  Marca de agua diagonal suave «Diseño preliminar · Huluppu» sobre la página, que no tape el contenido.
+  No inventar datos: precios, horarios o servicios que no consten en esta ficha van como «por confirmar» o se omiten.
+  CTA genérico a Instagram/WhatsApp sin número de teléfono. El precio de la web de Huluppu NO va en la página del negocio.
+  Fotos reales de assets/, sin generar imágenes. Legible sin zoom en móvil; titular y foto de portada en el primer pantallazo.
+estado: ficha
