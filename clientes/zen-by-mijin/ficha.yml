@@ -1,0 +1,59 @@
+slug: zen-by-mijin
+nombre: "ZEN by Mijin"
+sector: "Peluquería premium: alisado coreano, balayage y babylights"
+zona: "Alcaravaneras / Centro, Las Palmas de Gran Canaria"
+web_actual: "Sin web propia localizada; enlaces a mensajería, TikTok y Booksy"
+contacto:
+  persona: ""
+  dm: "@salonzenbymijin"
+idioma: es
+marca:
+  colores:
+    primario: "#C6A15B"
+    tinta: "#171512"
+    fondo: "#F7F2EA"
+  fuentes: ["serif elegante o sans premium para titulares", "sans limpia para texto"]
+  logo: assets/logo.jpg
+  claim: "Luxury Hair Experience · Atención personalizada"
+servicios:
+  - nombre: "Alisado coreano"
+    descripcion: "Servicio estrella; precio según largo y densidad, con valoración previa."
+    precio: "180-280 € (promoción observada, por confirmar)"
+  - nombre: "Balayage + babylights"
+    descripcion: "Color con matiz, hidratación, corte y peinado según largo."
+    precio: "200-320 €+ (por confirmar)"
+  - nombre: "Babylights"
+    descripcion: "Babylights con esfumado, matiz, hidratación, corte y peinado según largo."
+    precio: "200-300 €+ (por confirmar)"
+  - nombre: "Corte"
+    descripcion: "Corte personalizado según técnica, largo y volumen."
+    precio: "desde 25 €"
+  - nombre: "Valoración y asesoramiento"
+    descripcion: "Valoración previa, con prueba de mecha si hace falta."
+    precio: "10 €"
+textos:
+  portada_titulo: "Pelo liso, brillante, sin pelear con él cada mañana"
+  portada_entrada: "Alisado coreano, balayage y babylights con atención personalizada en Las Palmas."
+  sobre: "Un salón premium especializado en alisado coreano y color, donde cada servicio empieza con valoración del cabello."
+  cta: "Pedir valoración"
+fotos:
+  - archivo: assets/foto-01.jpg
+    pie: "Equipo del salón"
+    uso: sobre
+  - archivo: assets/foto-02.jpg
+    pie: "Resultado de cabello liso y brillante"
+    uso: resultados
+  - archivo: assets/foto-03.jpg
+    pie: "Cabello largo liso tras el servicio"
+    uso: resultados
+  - archivo: assets/foto-04.jpg
+    pie: "Trabajo de alisado en el salón"
+    uso: proceso
+  - archivo: assets/foto-05.jpg
+    pie: "Clienta mostrando el acabado liso"
+    uso: portada
+  - archivo: assets/foto-06.jpg
+    pie: "Interior del salón con sillones de peluquería"
+    uso: espacio
+notas_muse: "Diseño preliminar premium, móvil primero, marca de agua diagonal suave «Diseño preliminar · Huluppu» visible sin tapar contenido. assets/logo.jpg es foto de perfil con camiseta ZEN, NO logotipo vectorial: usar el nombre en tipografía premium. foto-02 a foto-05 llevan textos e iconos de redes sociales quemados: recortar en derivados a la zona limpia del cabello o usarlas pequeñas en resultados; no tocar originales. NO usar la nota de Google como reclamo. Precios de Booksy observados el 2026-12-21, alisado en promoción: mostrar con cautela «según largo y densidad, por confirmar». No inventar horarios, dirección exacta, teléfono ni email; zona solo. CTA genérico a Instagram (ig.me) sin datos personales; Booksy puede mencionarse como reserva actual sin enlazar datos personales."
+estado: ficha
