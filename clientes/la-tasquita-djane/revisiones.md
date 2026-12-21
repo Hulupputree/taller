@@ -24,3 +24,16 @@ Veredicto: base aprobada, no rehacer. Aplicar los cambios numerados y subir iter
 
 7. **Hero móvil: el rótulo se corta y el titular cae sobre el cartel de Mahou.** En la captura móvil «LA TASQUITA» pierde la última letra y «Las Palmas» queda sobre el logo rojo de Mahou, que compite con el titular. Ajusta `background-position`/recorte del derivado (punto 1) para que el rótulo entre entero o se corte con intención, y oscurece el degradado tras el titular para tapar la marca de terceros. En escritorio el hero se lee bien.
 8. **Sello fijo: que no tape el CTA al hacer scroll.** El sello inferior derecho se solapa con botones al desplazar la página; al subirlo a 11 px (punto 6) comprueba que no cubre «Encarga tu tortilla» en móvil.
+
+## Verificación visual iteración 2
+
+Verificado por Muse el 2026-12-21 con render real en móvil 390×844 (primer pantallazo y página completa) y escritorio 1280×900. Hermes sin cuota de visión: la comprobación visual la hace Muse.
+
+- ✅ Hero: el rótulo «LA TASQUITA D'JANE» entra entero en móvil y escritorio, sin placa de Mahou compitiendo con el titular (texto sobre tinta, sin overlay).
+- ✅ Plato de calamares recortado al plato, sin texto del cartel.
+- ✅ Titular «La tortilla, a lo grande»: el «9 kg» queda solo en el texto quemado de la foto de cocina, sin duplicar.
+- ✅ Sello «Diseño preliminar · Huluppu» legible en esquina, sin tapar el CTA «Encarga tu tortilla» en el primer pantallazo.
+- ✅ Un solo «Precios por confirmar con el local»; sin precios ni horarios inventados; sin email, teléfono ni dirección (solo calle/zona comercial y handle).
+- ✅ Fotos reales, sin desbordamiento horizontal en móvil, legibilidad correcta.
+
+**Resultado: aprobado para captura de DM.** Sin correcciones para iteración 3.
