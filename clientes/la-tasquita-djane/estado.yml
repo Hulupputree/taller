@@ -1,29 +1,37 @@
 slug: la-tasquita-djane
 estado: revision
-iteracion: 1
+iteracion: 2
 generado: 2026-12-21
 generado_por: Hermes
 entregable: out/index.html
 autocontenido: true
-peso_kb: 1621
+peso_kb: 760
 fuentes:
   - "Young Serif 400 incrustada"
   - "Inter 400-600 incrustada"
 imagenes:
-  - {archivo: assets/foto-05.jpg, uso: hero}
+  - {archivo: assets/derivados/hero-rotulo.jpg, uso: hero, nota: "derivado de assets/foto-05.jpg recortado al rótulo; el original no se toca"}
   - {archivo: assets/foto-03.jpg, uso: seccion-carta}
   - {archivo: assets/foto-04.jpg, uso: seccion-tortilla}
   - {archivo: assets/foto-02.jpg, uso: seccion-el-local}
-  - {archivo: assets/foto-01.jpg, uso: seccion-el-local}
-  - {archivo: assets/foto-06.jpg, uso: seccion-el-local}
+  - {archivo: assets/derivados/calamares.jpg, uso: seccion-el-local, nota: "derivado de assets/foto-06.jpg recortado al plato; sin el texto del cartel"}
   - {archivo: assets/logo.jpg, uso: cabecera-y-pie}
 decisiones:
-  - "Hero a sangre sobre la fachada con degradado lateral para que el titular se lea sobre el rótulo."
-  - "La carta usa línea de puntos entre nombre y precio, como una carta de bar."
-  - "La tortilla tiene su propio bloque oscuro con la foto de cocina (el texto del vídeo original se mantiene dentro de la foto)."
-  - "Los precios van como «Precio a confirmar» en lugar de inventar cifras."
-marca_agua: "diagonal tenue «Diseño preliminar · Huluppu» + sello en esquina"
+  - "Hero recompuesto: banda del rótulo a sangre y texto debajo sobre tinta (sin overlay), para que el rótulo entre entero y no compita con la placa de Mahou."
+  - "La carta usa filas con regla y una sola nota de precios; sin línea de puntos al quitar el precio por fila."
+  - "Se retira la fachada vertical de la galería (repetía el rótulo del hero)."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» al 0,13 + sello en esquina 11 px / 0,82"
+cambios_v2:
+  - "Derivado assets/derivados/hero-rotulo.jpg (1850×545, recorte 100,300–1950,845 de foto-05) usado en el hero; original intacto."
+  - "Peso 1.621 KB → 760 KB (hero 113 KB, interior 144 KB, resto ≤ 77 KB)."
+  - "Bloque tortilla: titular nuevo «La tortilla, a lo grande»; el 9 kg queda solo en la foto."
+  - "Galería: interior + plato recortado (assets/derivados/calamares.jpg), sin repetir fachada."
+  - "Un solo «Precios por confirmar con el local» en la carta en vez de tres marcas."
+  - "Sello a 11 px / 0,82 en dos líneas; diagonal igual (0,13)."
+  - "Hero móvil: imagen a proporción natural del recorte (3,3:1) sin recorte lateral; medido h1 232-310 y CTA 420-476 en 390×844."
+cambios_pendientes:
+  - "Verificación visual de Muse de la iteración 2 (recorte del rótulo y del plato)."
 pendiente_confirmar:
   - "Precios de desayunos, menú del día, tortillas y celebraciones"
   - "Horarios"
-revision_muse: pendiente
+revision_muse: iteracion 2 pendiente
