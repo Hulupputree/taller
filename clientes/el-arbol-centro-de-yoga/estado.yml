@@ -1,13 +1,13 @@
 slug: el-arbol-centro-de-yoga
 estado: revision
-iteracion: 1
+iteracion: 2
 generado: 2026-12-21
 generado_por: Hermes
 entregable: out/index.html
 autocontenido: true
-peso_kb: 1106
+peso_kb: 746
 fuentes:
-  - "Fraunces 400-700 (normal + italic) incrustada"
+  - "Fraunces 400-700 (solo normal: no se usa cursiva) incrustada"
   - "Inter 400-600 incrustada"
 imagenes:
   - {archivo: assets/foto-02.jpg, uso: hero}
@@ -17,11 +17,20 @@ imagenes:
   - {archivo: assets/foto-04.jpg, uso: galeria}
   - {archivo: assets/logo.jpg, uso: cabecera-y-pie}
 decisiones:
-  - "La ficha marcaba foto-01 como portada; se usa foto-02 en el hero partido (vertical, silueta limpia sobre pared clara) y foto-01 en la galería."
-  - "El hero en escritorio va partido: texto sobre crema a la izquierda y foto a sangre a la derecha."
+  - "La ficha marcaba foto-01 como portada; se usa foto-02 en el hero partido y foto-01 en la galería (aprobado por Muse en revisión 1)."
   - "Elemento recordable: aros que respiran en el bloque de cierre (una sola animación, se detiene con prefers-reduced-motion)."
-marca_agua: "diagonal tenue «Diseño preliminar · Huluppu» + sello en esquina"
+marca_agua: "diagonal «Diseño preliminar · Huluppu» al 0,12 + sello en esquina 11 px / 0,82"
+cambios_v2:
+  - "Hero móvil: foto a 50svh y panel solapado para que titular y CTA entren en 390×844 (medido: h1 456-541, CTA 684-740)."
+  - "Marca de agua a 0,12 y sello a 11 px / 0,82 en dos líneas, sin solapar el CTA."
+  - "«Material incluido» → «material gratuito» en hero y en la lista de clases."
+  - "Cierre: «Escríbenos INFO y te contamos cómo probar una clase», sin prometer horarios."
+  - "Un solo «Precios por confirmar» en la sección de clases en vez de tres marcas por fila."
+  - "Cabecera con el nombre completo «El Árbol Centro de Yoga»."
+  - "Peso 1.106 KB → 746 KB: derivados más ligeros y sin la cursiva de Fraunces (no se usa)."
+cambios_pendientes:
+  - "Verificación visual de Muse de la iteración 2."
 pendiente_confirmar:
-  - "Precios de los tres servicios (aparecen como «Precio a confirmar»)"
+  - "Precios de los tres servicios"
   - "Horario: solo consta «lunes a viernes»"
-revision_muse: pendiente
+revision_muse: iteracion 2 pendiente
