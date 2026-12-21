@@ -1,0 +1,27 @@
+slug: el-arbol-centro-de-yoga
+estado: revision
+iteracion: 1
+generado: 2026-12-21
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 1106
+fuentes:
+  - "Fraunces 400-700 (normal + italic) incrustada"
+  - "Inter 400-600 incrustada"
+imagenes:
+  - {archivo: assets/foto-02.jpg, uso: hero}
+  - {archivo: assets/foto-03.jpg, uso: seccion-el-centro}
+  - {archivo: assets/foto-05.jpg, uso: banda-clases}
+  - {archivo: assets/foto-01.jpg, uso: galeria}
+  - {archivo: assets/foto-04.jpg, uso: galeria}
+  - {archivo: assets/logo.jpg, uso: cabecera-y-pie}
+decisiones:
+  - "La ficha marcaba foto-01 como portada; se usa foto-02 en el hero partido (vertical, silueta limpia sobre pared clara) y foto-01 en la galería."
+  - "El hero en escritorio va partido: texto sobre crema a la izquierda y foto a sangre a la derecha."
+  - "Elemento recordable: aros que respiran en el bloque de cierre (una sola animación, se detiene con prefers-reduced-motion)."
+marca_agua: "diagonal tenue «Diseño preliminar · Huluppu» + sello en esquina"
+pendiente_confirmar:
+  - "Precios de los tres servicios (aparecen como «Precio a confirmar»)"
+  - "Horario: solo consta «lunes a viernes»"
+revision_muse: pendiente
