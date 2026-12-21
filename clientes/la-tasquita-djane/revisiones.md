@@ -19,3 +19,8 @@ Veredicto: base aprobada, no rehacer. Aplicar los cambios numerados y subir iter
 4. **Galería «El local»: quitar la repetición de fachada.** La foto de entrada repite la fachada del hero. Deja interior grande + calamares, y si mantienes la entrada, que sea la pieza pequeña. Recorta además el cartel de calamares al plato: el texto pequeño del cartel (tarjeta de fidelidad) no consta en la ficha y a tamaño móvil no se lee.
 5. **«Precio a confirmar» tres veces resta acabado.** En la carta deja una sola nota («Precios por confirmar con el local») o ninguna marca por fila; los precios pendientes ya quedan registrados en `estado.yml`.
 6. **Sello de esquina más legible.** Sube el sello «Diseño preliminar · Huluppu» a ~11 px y opacidad ~0,8 para que se lea en la captura que se envíe por DM. La marca diagonal se queda como está.
+
+## Verificación visual (capturas móvil 390×844 y escritorio 1280×900)
+
+7. **Hero móvil: el rótulo se corta y el titular cae sobre el cartel de Mahou.** En la captura móvil «LA TASQUITA» pierde la última letra y «Las Palmas» queda sobre el logo rojo de Mahou, que compite con el titular. Ajusta `background-position`/recorte del derivado (punto 1) para que el rótulo entre entero o se corte con intención, y oscurece el degradado tras el titular para tapar la marca de terceros. En escritorio el hero se lee bien.
+8. **Sello fijo: que no tape el CTA al hacer scroll.** El sello inferior derecho se solapa con botones al desplazar la página; al subirlo a 11 px (punto 6) comprueba que no cubre «Encarga tu tortilla» en móvil.
