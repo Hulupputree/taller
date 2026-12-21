@@ -1,0 +1,27 @@
+slug: trattoria-calabre
+estado: revision
+iteracion: 1
+generado: 2026-12-21
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 814
+fuentes:
+  - "DM Serif Display 400 (normal + italic) incrustada"
+  - "Inter 400-600 incrustada"
+imagenes:
+  - {archivo: assets/foto-01.jpg, uso: hero}
+  - {archivo: assets/derivados/albondigas.jpg, uso: seccion-carta, nota: "derivado de assets/foto-02.jpg recortado 0,450-1170,2010 (sin barra de estado); original intacto"}
+  - {archivo: assets/derivados/pizza-tabla.jpg, uso: seccion-carta, nota: "derivado de assets/foto-03.jpg recortado 0,180-1170,1642"}
+  - {archivo: assets/foto-04.jpg, uso: seccion-horno}
+  - {archivo: assets/derivados/pasta.jpg, uso: seccion-horno, nota: "derivado de assets/foto-05.jpg recortado 0,800-1170,2262"}
+decisiones:
+  - "Logo.jpg es foto del propietario con una pizza, no un logotipo: no se usa; el nombre va en DM Serif Display."
+  - "Las tres capturas verticales con barra de estado se recortaron en assets/derivados/ (originales intactos)."
+  - "Precios orientativos de la ficha marcados «por confirmar»; pizza y sala privada sin cifra."
+  - "Hero a sangre sobre el horno de leña con degradado lateral y vertical."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» color #A2886E al 0,14 + sello 11 px / 0,82 en dos líneas"
+pendiente_confirmar:
+  - "Precios de pizza, sala privada y confirmación de los orientativos de carta"
+  - "Horarios, dirección exacta y teléfono no constan"
+revision_muse: pendiente
