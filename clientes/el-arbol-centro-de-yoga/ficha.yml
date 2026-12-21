@@ -1,0 +1,60 @@
+slug: el-arbol-centro-de-yoga
+nombre: "El Árbol Centro de Yoga"
+sector: "Centro de yoga y meditación"
+zona: "Zona de Carvajal, Las Palmas de Gran Canaria"
+web_actual: "Sin web propia localizada (verificado el 2026-12-21: Instagram sin enlace ni web en la ficha de empresa, y en buscadores su «website» es el propio Instagram)"
+contacto:
+  persona: ""
+  dm: "@elarbolcentroyoga"
+idioma: es
+
+marca:
+  colores:
+    primario: "#4A6741"
+    tinta: "#22201C"
+    fondo: "#F7F3EC"
+  fuentes: []
+  logo: assets/logo.jpg
+  claim: "Yoga y meditación"
+
+servicios:
+  - nombre: "Clases presenciales de yoga y pilates"
+    descripcion: "Clases de lunes a viernes, en grupo o privadas y adaptadas a todos los niveles: Hatha Suave, Hatha Alineación, Vinyasa Flow, Yin y Pilates. El material para las clases es gratuito."
+    precio: "por confirmar"
+  - nombre: "Clases sueltas y bonos"
+    descripcion: "Puedes venir a clases sueltas o elegir bonos mensuales o trimestrales, según tu ritmo."
+    precio: "por confirmar"
+  - nombre: "Masaje thai"
+    descripcion: "Masaje thai con reserva previa, para soltar el cuerpo y completar la práctica."
+    precio: "por confirmar"
+
+textos:
+  portada_titulo: "Yoga y meditación para volver a ti"
+  portada_entrada: "Clases presenciales de lunes a viernes en Las Palmas de Gran Canaria, en grupo o privadas y para todos los niveles, con el material incluido."
+  sobre: "El Árbol es un centro de yoga y meditación donde la práctica va más allá de la postura: alineación, respiración y calma, con clases sueltas o bonos mensuales y trimestrales y masaje thai con reserva previa."
+  cta: "Escríbenos INFO y te contamos cómo probar una clase"
+
+fotos:
+  - archivo: assets/foto-01.jpg
+    pie: "Sala del centro durante una clase"
+    uso: portada
+  - archivo: assets/foto-02.jpg
+    pie: "Práctica de alineación en el centro"
+    uso: galeria
+  - archivo: assets/foto-03.jpg
+    pie: "Rincón de meditación del centro"
+    uso: galeria
+  - archivo: assets/foto-04.jpg
+    pie: "Postura de flexión en clase"
+    uso: galeria
+  - archivo: assets/foto-05.jpg
+    pie: "Sostener la postura"
+    uso: galeria
+
+notas_muse: >
+  Diseño preliminar premium, responsive móvil primero, una sola página HTML autocontenida.
+  Marca de agua diagonal suave «Diseño preliminar · Huluppu» sobre la página, que no tape el contenido.
+  No inventar datos: precios, horarios o servicios que no consten en esta ficha van como «por confirmar» o se omiten.
+  CTA genérico a Instagram/WhatsApp sin número de teléfono. El precio de la web de Huluppu NO va en la página del negocio.
+  Fotos reales de assets/, sin generar imágenes. Legible sin zoom en móvil; titular y foto de portada en el primer pantallazo.
+estado: ficha
