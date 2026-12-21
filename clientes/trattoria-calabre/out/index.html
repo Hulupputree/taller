@@ -109,7 +109,13 @@ section{padding-block:clamp(54px,7.5vw,100px)}
 .privada p{color:rgba(255,248,238,.94);max-width:46ch;font-size:18px}
 .btn-crema{display:inline-block;justify-self:start;background:#FFF8EE;color:var(--tinta);text-decoration:none;font-weight:600;padding:15px 22px;border-radius:4px;font-size:16px}
 .btn-crema:hover{background:#fff}
-@media(min-width:900px){.privada .wrap{grid-template-columns:1.15fr .85fr;align-items:end;gap:56px}.btn-crema{justify-self:end}}
+.detalles{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,248,238,.45)}
+.detalles li{font-family:var(--display);font-size:clamp(26px,3vw,36px);line-height:1.1;padding:14px 0;border-bottom:1px solid rgba(255,248,238,.3);color:#FFF8EE}
+.btn-crema{margin-top:24px}
+@media(min-width:900px){
+  .privada .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:clamp(40px,6vw,88px)}
+  .btn-crema{justify-self:start}
+}
 
 /* pie */
 .pie{background:var(--tinta);color:#D6C9BD;padding:clamp(38px,5.5vw,56px) 0 26px;font-size:14.5px}
@@ -124,8 +130,8 @@ section{padding-block:clamp(54px,7.5vw,100px)}
 
 /* marca de agua */
 .agua{position:fixed;inset:0;z-index:60;pointer-events:none;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='300'%3E%3Ctext x='20' y='170' transform='rotate(-24 280 150)' font-family='Inter,Arial,sans-serif' font-size='15' letter-spacing='1' fill='%23A2886E' fill-opacity='0.14'%3EDise%C3%B1o%20preliminar%20%C2%B7%20Huluppu%3C/text%3E%3C/svg%3E")}
-.sello{position:fixed;right:10px;bottom:10px;z-index:61;pointer-events:none;background:rgba(33,23,18,.62);color:#FFF8EE;font:600 11px/1.25 var(--sans);letter-spacing:.02em;padding:7px 10px;border-radius:10px;opacity:.82;text-align:center;max-width:104px}
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='300'%3E%3Ctext x='20' y='170' transform='rotate(-24 280 150)' font-family='Inter,Arial,sans-serif' font-size='15' letter-spacing='1' fill='%238A6A55' fill-opacity='0.2'%3EDise%C3%B1o%20preliminar%20%C2%B7%20Huluppu%3C/text%3E%3C/svg%3E")}
+.sello{position:fixed;right:8px;bottom:8px;z-index:61;pointer-events:none;background:rgba(33,23,18,.66);color:#FBF7F0;font:600 9.5px/1.25 var(--sans);letter-spacing:.005em;padding:5px 6px;border-radius:8px;opacity:.88;text-align:center;max-width:56px}
 .sello span{display:block}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -165,31 +171,31 @@ section{padding-block:clamp(54px,7.5vw,100px)}
   <div class="rej">
     <div>
       <h2>La carta</h2>
-      <p class="nota">Precios orientativos, por confirmar antes de publicar.</p>
+      <p class="nota">Precios orientativos (por confirmar antes de publicar).</p>
       <ul class="tarifa">
         <li>
           <h3>Pizza al horno de leña</h3>
-          <span class="precio">Precio por confirmar</span>
+          <span class="precio">—</span>
           <p>Pizza napolitana como producto protagonista.</p>
         </li>
         <li>
           <h3>Pasta fresca</h3>
-          <span class="precio">17-30 € · por confirmar</span>
+          <span class="precio">17-30 €</span>
           <p>Platos de pasta de la casa.</p>
         </li>
         <li>
           <h3>Entrantes para compartir</h3>
-          <span class="precio">19-28 € · por confirmar</span>
+          <span class="precio">19-28 €</span>
           <p>Entrantes italianos para abrir mesa.</p>
         </li>
         <li>
           <h3>Degustación Calabrè</h3>
-          <span class="precio">50 € · por confirmar</span>
+          <span class="precio">50 €</span>
           <p>Degustación de entrantes para 4 personas.</p>
         </li>
         <li>
           <h3>Sala privada y eventos</h3>
-          <span class="precio">Precio por confirmar</span>
+          <span class="precio">—</span>
           <p>Espacio para celebraciones y grupos.</p>
         </li>
       </ul>
@@ -228,8 +234,13 @@ section{padding-block:clamp(54px,7.5vw,100px)}
     <div>
       <h2>Sala privada y eventos</h2>
       <p>Espacio para celebraciones y grupos. Consulta disponibilidad y menús por Instagram.</p>
+      <a class="btn-crema" href="https://ig.me/m/trattoriacalabr_e">Reservar por Instagram</a>
     </div>
-    <a class="btn-crema" href="https://ig.me/m/trattoriacalabr_e">Reservar por Instagram</a>
+    <ul class="detalles" aria-label="Para qué sirve la sala privada">
+      <li>Celebraciones</li>
+      <li>Grupos</li>
+      <li>Menús a consultar</li>
+    </ul>
   </div>
 </section>
 
@@ -255,6 +266,6 @@ section{padding-block:clamp(54px,7.5vw,100px)}
 </footer>
 
 <div class="agua" aria-hidden="true"></div>
-<div class="sello" aria-hidden="true"><span>Diseño preliminar</span><span>Huluppu</span></div>
+<div class="sello" aria-hidden="true"><span>Diseño</span><span>preliminar</span><span>Huluppu</span></div>
 </body>
 </html>

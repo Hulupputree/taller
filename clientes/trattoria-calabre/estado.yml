@@ -1,27 +1,33 @@
 slug: trattoria-calabre
 estado: revision
-iteracion: 1
+iteracion: 2
 generado: 2026-12-21
 generado_por: Hermes
 entregable: out/index.html
 autocontenido: true
-peso_kb: 814
+peso_kb: 815
 fuentes:
   - "DM Serif Display 400 (normal + italic) incrustada"
   - "Inter 400-600 incrustada"
 imagenes:
   - {archivo: assets/foto-01.jpg, uso: hero}
-  - {archivo: assets/derivados/albondigas.jpg, uso: seccion-carta, nota: "derivado de assets/foto-02.jpg recortado 0,450-1170,2010 (sin barra de estado); original intacto"}
+  - {archivo: assets/derivados/albondigas.jpg, uso: seccion-carta, nota: "derivado de assets/foto-02.jpg recortado 0,450-1170,2010"}
   - {archivo: assets/derivados/pizza-tabla.jpg, uso: seccion-carta, nota: "derivado de assets/foto-03.jpg recortado 0,180-1170,1642"}
   - {archivo: assets/foto-04.jpg, uso: seccion-horno}
   - {archivo: assets/derivados/pasta.jpg, uso: seccion-horno, nota: "derivado de assets/foto-05.jpg recortado 0,800-1170,2262"}
 decisiones:
   - "Logo.jpg es foto del propietario con una pizza, no un logotipo: no se usa; el nombre va en DM Serif Display."
-  - "Las tres capturas verticales con barra de estado se recortaron en assets/derivados/ (originales intactos)."
-  - "Precios orientativos de la ficha marcados «por confirmar»; pizza y sala privada sin cifra."
-  - "Hero a sangre sobre el horno de leña con degradado lateral y vertical."
-marca_agua: "diagonal «Diseño preliminar · Huluppu» color #A2886E al 0,14 + sello 11 px / 0,82 en dos líneas"
+  - "Precios orientativos de la ficha con una sola nota general; pizza y sala privada sin cifra («—»)."
+  - "Sala privada resuelta con lista tipográfica (celebraciones, grupos, menús a consultar) sin inventar capacidad ni condiciones."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» #8A6A55 al 0,20 + sello compacto 9,5 px / 0,88 en tres líneas"
+cambios_v2:
+  - "Marca de agua diagonal subida a opacidad 0,20 con color #8A6A55, legible sobre crema y sobre la foto oscura del hero."
+  - "Carta: una sola nota de precios; pizza y sala privada con «—» en la columna de precio; pasta, entrantes y degustación solo con la cifra."
+  - "Bloque «Sala privada y eventos»: lista tipográfica en DM Serif Display (Celebraciones · Grupos · Menús a consultar) y CTA; sin inventar aforo ni condiciones."
+  - "Sello compacto (56x46) en la esquina, fuera de la columna en escritorio; comprobado sin solape de glifos a 390 y 1280."
+cambios_pendientes:
+  - "Verificación visual de Muse de la iteración 2."
 pendiente_confirmar:
   - "Precios de pizza, sala privada y confirmación de los orientativos de carta"
   - "Horarios, dirección exacta y teléfono no constan"
-revision_muse: pendiente
+revision_muse: iteracion 2 pendiente
