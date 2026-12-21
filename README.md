@@ -6,7 +6,12 @@ Mesa de trabajo Huluppu × Muse. Un negocio = una carpeta en `clientes/`. Una fi
 
 `huluppu.es` es la web viva (GitHub Pages publica `site/`). Meter borradores de clientes ahí
 obliga a proteger rutas y mezcla historial de agencia con trabajo en curso. Este repo es
-privado: nada de lo que entre aquí se publica solo.
+solo mesa de trabajo, sin Pages: nada de lo que entre aquí se publica en la web.
+
+**Es público a propósito.** El token de Muse solo ve repos públicos (los cuatro de clientes),
+así que la alternativa a abrirlo era que Muse no pudiera leer ni escribir. Consecuencia:
+aquí no se escriben datos personales (email, teléfono, dirección). El contacto vive fuera
+del repo; en la ficha solo va el `dm` por el que Muse escribe.
 
 ## Flujo
 

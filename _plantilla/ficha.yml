@@ -7,9 +7,7 @@ zona: ""
 web_actual: ""
 contacto:
   persona: ""
-  email: ""
-  telefono: ""
-  dm: ""            # canal y usuario si Muse envía por DM
+  dm: ""            # canal y usuario por el que Muse escribe (sin email/teléfono: repo público)
 idioma: es
 
 marca:
