@@ -1,0 +1,29 @@
+slug: la-tasquita-djane
+estado: revision
+iteracion: 1
+generado: 2026-12-21
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 1621
+fuentes:
+  - "Young Serif 400 incrustada"
+  - "Inter 400-600 incrustada"
+imagenes:
+  - {archivo: assets/foto-05.jpg, uso: hero}
+  - {archivo: assets/foto-03.jpg, uso: seccion-carta}
+  - {archivo: assets/foto-04.jpg, uso: seccion-tortilla}
+  - {archivo: assets/foto-02.jpg, uso: seccion-el-local}
+  - {archivo: assets/foto-01.jpg, uso: seccion-el-local}
+  - {archivo: assets/foto-06.jpg, uso: seccion-el-local}
+  - {archivo: assets/logo.jpg, uso: cabecera-y-pie}
+decisiones:
+  - "Hero a sangre sobre la fachada con degradado lateral para que el titular se lea sobre el rótulo."
+  - "La carta usa línea de puntos entre nombre y precio, como una carta de bar."
+  - "La tortilla tiene su propio bloque oscuro con la foto de cocina (el texto del vídeo original se mantiene dentro de la foto)."
+  - "Los precios van como «Precio a confirmar» en lugar de inventar cifras."
+marca_agua: "diagonal tenue «Diseño preliminar · Huluppu» + sello en esquina"
+pendiente_confirmar:
+  - "Precios de desayunos, menú del día, tortillas y celebraciones"
+  - "Horarios"
+revision_muse: pendiente
