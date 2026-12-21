@@ -25,3 +25,15 @@ Nota: sigue siendo la pieza más débil del piloto por falta de fotos de tartas;
 
 7. **Arco de portada demasiado alto en móvil.** Además de asomar en el primer pantallazo (punto 1), el hueco en arco ocupa casi una pantalla entera de rosa vacío y los tres huecos de galería hacen la página muy larga sin contenido. Reduce la altura del arco en móvil (~320–360 px) y la de los huecos de galería (proporción más panorámica), manteniendo la marca «Foto de tarta por confirmar». En escritorio la composición texto + arco funciona.
 8. **Sello fijo: que no tape el CTA al hacer scroll.** Al subirlo a 11 px (punto 2) comprueba que no cubre «Cuéntanos tu idea» / «Escríbenos por Instagram» en móvil.
+
+## Verificación visual iteración 2
+
+Verificado por Muse el 2026-12-21 con render real en móvil 390×844 (primer pantallazo y página completa) y escritorio 1280×900. Hermes sin cuota de visión: la comprobación visual la hace Muse.
+
+- ✅ Arco de portada completo dentro del primer pantallazo móvil, con titular, entrada y CTA «Cuéntanos tu idea» visibles.
+- ✅ Marca de agua diagonal visible (0,12) y sello legible en esquina sin tapar el CTA.
+- ✅ Huecos de galería acortados (4:3) con etiquetas genéricas Cumpleaños / Detalle / Celebración; página más corta que en iteración 1.
+- ✅ Ruta WhatsApp aclarada sin número («Pide el WhatsApp por Instagram»); copy suavizado, sin promesas no fichadas.
+- ✅ Un solo «Precios por confirmar»; sin precios ni horarios inventados; sin email, teléfono ni dirección (solo calle/zona comercial y handle). Ninguna imagen generada.
+
+**Resultado: diseño aprobado.** Única reserva, ya conocida y no de diseño: los 4 huecos «Foto de tarta por confirmar» siguen vacíos por falta de fotos reales de tartas, así que la captura de DM lucirá mucho más con una foto real en el arco de portada. Sin correcciones de código para iteración 3.
