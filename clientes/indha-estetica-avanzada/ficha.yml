@@ -1,0 +1,59 @@
+slug: indha-estetica-avanzada
+nombre: "INDHA estética avanzada"
+sector: "Estética avanzada: lipedema, drenaje, post-operatorio y maderoterapia"
+zona: "Centro, Las Palmas de Gran Canaria (dentro de Salon Blanc)"
+web_actual: "Sin web propia localizada; único enlace a Booksy"
+contacto:
+  persona: ""
+  dm: "@indha_estetica.avanzada"
+idioma: es
+marca:
+  colores:
+    primario: "#7D8F7A"
+    tinta: "#2E3833"
+    fondo: "#F5F1EA"
+  fuentes: ["serif suave para titulares", "sans limpia para texto"]
+  logo: assets/logo.jpg
+  claim: "Estética avanzada y bienestar corporal"
+servicios:
+  - nombre: "Tratamiento conservador de lipedema"
+    descripcion: "Bono de 4 sesiones de tratamiento conservador de lipedema."
+    precio: "280-290 € bono x4 (por confirmar)"
+  - nombre: "Drenaje linfático corporal"
+    descripcion: "Masaje manual para favorecer el drenaje y aliviar la sensación de hinchazón."
+    precio: "65 € sesión · 210 € bono x4"
+  - nombre: "Drenaje post-operatorio"
+    descripcion: "Acompañamiento en la recuperación tras cirugía, según valoración."
+    precio: "65 € sesión · 210 € bono x4"
+  - nombre: "Maderoterapia corporal"
+    descripcion: "Maderoterapia corporal básica por zonas."
+    precio: "65 € sesión · 190 € bono x4"
+  - nombre: "Radiofrecuencia corporal"
+    descripcion: "Tratamiento corporal orientado a firmeza y textura de la piel."
+    precio: "70 € sesión · 250 € bono x4"
+textos:
+  portada_titulo: "Tu cuerpo, acompañado con criterio"
+  portada_entrada: "Lipedema, drenaje y post-operatorio con valoración previa en el centro de Las Palmas."
+  sobre: "Estética avanzada dentro de Salon Blanc, especializada en lipedema, drenaje linfático, post-operatorio y maderoterapia."
+  cta: "Pedir valoración"
+fotos:
+  - archivo: assets/foto-01.jpg
+    pie: "Profesional de INDHA con utensilio de maderoterapia"
+    uso: portada
+  - archivo: assets/foto-02.jpg
+    pie: "Comparativa de piernas de tratamiento corporal"
+    uso: resultados
+  - archivo: assets/foto-03.jpg
+    pie: "Comparativa de zona corporal tratada"
+    uso: resultados
+  - archivo: assets/foto-04.jpg
+    pie: "Comparativa de espalda y zona lumbar"
+    uso: resultados
+  - archivo: assets/foto-05.jpg
+    pie: "Comparativa de piernas y glúteo"
+    uso: resultados
+  - archivo: assets/foto-06.jpg
+    pie: "Comparativa posterior de tratamiento corporal"
+    uso: resultados
+notas_muse: "Diseño preliminar premium y sereno, móvil primero, marca de agua diagonal suave «Diseño preliminar · Huluppu» visible sin tapar contenido. assets/logo.jpg sí es el logotipo indha sobre fondo claro, 150x150: usar pequeño y pedir original si responden. foto-02 a foto-06 son comparativas corporales antes/después: usar con mucha discreción, pequeñas, en una sección de resultados y nunca como portada; no prometer resultados ni usar lenguaje médico absoluto. Escala pequeña dentro de Salon Blanc: no presentarlo como gran clínica. Precios de Booksy observados el 2026-12-21; lipedema aparece 280-290 € según fuente, marcar por confirmar. No inventar horarios, dirección exacta, teléfono ni email; zona solo. CTA genérico a Instagram (ig.me) sin datos personales; Booksy puede mencionarse como reserva actual."
+estado: ficha
