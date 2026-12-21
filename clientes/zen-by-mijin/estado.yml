@@ -1,28 +1,35 @@
 slug: zen-by-mijin
 estado: revision
-iteracion: 1
+iteracion: 2
 generado: 2026-12-21
 generado_por: Hermes
 entregable: out/index.html
 autocontenido: true
-peso_kb: 329
+peso_kb: 268
 fuentes:
   - "Instrument Serif 400 (normal + italic) incrustada"
   - "DM Sans 400-600 incrustada"
 imagenes:
-  - {archivo: assets/foto-06.jpg, uso: hero, nota: "interior del salón, 360x360 mostrada a máx. 380 px"}
-  - {archivo: assets/foto-01.jpg, uso: seccion-el-salon}
-  - {archivo: assets/foto-02.jpg, uso: resultados, nota: "mostrada a 220 px máx. por llevar texto quemado"}
-  - {archivo: assets/foto-03.jpg, uso: resultados}
-  - {archivo: assets/foto-04.jpg, uso: resultados}
-  - {archivo: assets/foto-05.jpg, uso: resultados}
+  - {archivo: assets/derivados/zen-hero.jpg, uso: hero, nota: "copia de assets/foto-05.jpg (clienta con acabado liso); el hero anterior (foto-06) era en realidad un selfie de espejo, no el interior"}
+  - {archivo: assets/foto-01.jpg, uso: seccion-el-salon, nota: "foto de equipo nocturna; se muestra pequeña (máx. 280 px)"}
+  - {archivo: assets/derivados/zen-res-02.jpg, uso: resultados, nota: "derivado de assets/foto-02.jpg recortado 16,0-344,252 (sin franja inferior de texto)"}
+  - {archivo: assets/derivados/zen-res-03.jpg, uso: resultados, nota: "derivado de assets/foto-03.jpg recortado 16,48-344,340 (sin franja superior)"}
+  - {archivo: assets/derivados/zen-res-04.jpg, uso: resultados, nota: "derivado de assets/foto-04.jpg recortado 40,80-328,232 (zona limpia de cabello)"}
 decisiones:
-  - "Sin logotipo: el logo.jpg es foto de perfil con camiseta ZEN, no se usa; la marca va en Instrument Serif."
-  - "foto-02 a foto-05 se muestran pequeñas (máx. 220 px) en Resultados, como permite la ficha, para que los textos de redes quemados no se lean; originales intactos."
-  - "Precios: alisado coreano sin cifra («según largo y densidad · por confirmar»); balayage y babylights «desde 200 € · por confirmar»; corte desde 25 € y valoración 10 € tal como constan."
-  - "No se usa la nota de Google; sin horarios, dirección exacta ni teléfono; CTA a ig.me y Booksy mencionado solo como reserva."
-marca_agua: "diagonal «Diseño preliminar · Huluppu» color #8F8370 al 0,14 + sello 11 px / 0,82 en dos líneas"
+  - "Sin logotipo: logo.jpg es foto de perfil con camiseta ZEN; no se usa."
+  - "Las fotos con texto de redes se sustituyen por derivados recortados a la zona limpia; los originales no se tocan."
+  - "Alisado coreano recupera la señal de precio: «180-280 € · promoción observada, según largo y densidad, por confirmar»."
+  - "No se usa la nota de Google; sin horarios, dirección exacta ni teléfono; Booksy solo como reserva."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» #8F8370 al 0,18 + sello compacto 9,5 px / 0,88 en tres líneas"
+cambios_v2:
+  - "Hero: pasa a derivado de foto-05 (cabello liso brillante) en lugar de foto-06, que era un selfie de espejo; corregida también la descripción en estado.yml."
+  - "Resultados: de cuatro fotos a tres derivados recortados (zen-res-02/03/04) sin franjas con texto ni iconos; originales intactos."
+  - "Foto de equipo (foto-01): reducida a máx. 280 px para no bajar el tono premium."
+  - "Alisado coreano con cifra: 180-280 € · promoción observada, según largo y densidad, por confirmar."
+  - "Marca de agua diagonal a 0,18; sello compacto (56x46) y con respiro: padding-right en .dato al 70 px en móvil y en .tarifa li al 70 px en escritorio; comprobado sin solape de glifos a 390 y 1280."
+cambios_pendientes:
+  - "Verificación visual de Muse de la iteración 2 (recortes de derivados)."
 pendiente_confirmar:
   - "Precios de alisado, balayage y babylights (Booksy, promoción observada)"
   - "Fotos en mayor resolución y sin textos de redes"
-revision_muse: pendiente
+revision_muse: iteracion 2 pendiente
