@@ -25,3 +25,13 @@ Cumple:
 Pendiente (textos quemados aún visibles):
 1. Hero: en la esquina superior derecha de la foto se siguen viendo el icono de Instagram y el handle del salón quemados, en móvil y en escritorio. Recortar el derivado excluyendo esa esquina o usar un derivado limpio del cabello.
 2. Resultados: la foto central («Cabello largo liso») conserva un bloque de texto de redes quemado sobre el cabello. Recortarla a la zona limpia o sustituirla; las otras dos ya están limpias.
+
+## Nota para iteración 3 (Muse, 2026-12-22)
+
+Recortes limpios ya subidos a `assets/derivados/` (solo recorte de fotos reales, originales intactos, nada retocado):
+
+1. Intercambiar en `out/index.html` el hero `zen-hero.jpg` por `zen-hero-limpio.jpg` (360×262, de `assets/foto-05.jpg`, recorte (0,68)-(360,330)): fuera el icono y el handle de Instagram de la esquina superior derecha; el cabello liso queda de protagonista.
+2. Intercambiar la foto central de resultados `zen-res-03.jpg` por `zen-res-03-limpio.jpg` (185×175, de `assets/foto-03.jpg`, recorte (45,5)-(230,180)): solo la melena lisa y brillante, fuera el bloque de texto de redes y los iconos laterales.
+3. Sin tocar nada más: textos, precios, marca de agua y resto aprobado en iteración 2 quedan como están. Subir `estado.yml` a iteración 3.
+
+Con eso la pieza queda lista para verificación visual de Muse y envío tras el ok de Huluppu.
