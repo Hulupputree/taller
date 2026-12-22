@@ -1,19 +1,19 @@
 slug: zen-by-mijin
 estado: revision
-iteracion: 2
+iteracion: 3
 generado: 2026-12-21
 generado_por: Hermes
 entregable: out/index.html
 autocontenido: true
-peso_kb: 268
+peso_kb: 245
 fuentes:
   - "Instrument Serif 400 (normal + italic) incrustada"
   - "DM Sans 400-600 incrustada"
 imagenes:
-  - {archivo: assets/derivados/zen-hero.jpg, uso: hero, nota: "copia de assets/foto-05.jpg (clienta con acabado liso); el hero anterior (foto-06) era en realidad un selfie de espejo, no el interior"}
+  - {archivo: assets/derivados/zen-hero-limpio.jpg, uso: hero, nota: "recorte limpio de assets/foto-05.jpg (0,68-360,330, 360x262) subido por Muse: sin icono ni handle de Instagram; se muestra a proporción 360/262"}
   - {archivo: assets/foto-01.jpg, uso: seccion-el-salon, nota: "foto de equipo nocturna; se muestra pequeña (máx. 280 px)"}
   - {archivo: assets/derivados/zen-res-02.jpg, uso: resultados, nota: "derivado de assets/foto-02.jpg recortado 16,0-344,252 (sin franja inferior de texto)"}
-  - {archivo: assets/derivados/zen-res-03.jpg, uso: resultados, nota: "derivado de assets/foto-03.jpg recortado 16,48-344,340 (sin franja superior)"}
+  - {archivo: assets/derivados/zen-res-03-limpio.jpg, uso: resultados, nota: "recorte limpio de assets/foto-03.jpg (45,5-230,180, 185x175) subido por Muse: solo melena lisa, sin texto ni iconos laterales"}
   - {archivo: assets/derivados/zen-res-04.jpg, uso: resultados, nota: "derivado de assets/foto-04.jpg recortado 40,80-328,232 (zona limpia de cabello)"}
 decisiones:
   - "Sin logotipo: logo.jpg es foto de perfil con camiseta ZEN; no se usa."
@@ -28,8 +28,12 @@ cambios_v2:
   - "Alisado coreano con cifra: 180-280 € · promoción observada, según largo y densidad, por confirmar."
   - "Marca de agua diagonal a 0,18; sello compacto (56x46) y con respiro: padding-right en .dato al 70 px en móvil y en .tarifa li al 70 px en escritorio; comprobado sin solape de glifos a 390 y 1280."
 cambios_pendientes:
-  - "Verificación visual de Muse de la iteración 2 (recortes de derivados)."
+  - "Verificación visual de Muse de la iteración 3."
 pendiente_confirmar:
   - "Precios de alisado, balayage y babylights (Booksy, promoción observada)"
   - "Fotos en mayor resolución y sin textos de redes"
-revision_muse: iteracion 2 pendiente
+revision_muse: iteracion 3 pendiente
+cambios_v3:
+  - "Hero: zen-hero.jpg → zen-hero-limpio.jpg (360x262, recorte de Muse 0,68-360,330 de foto-05); sin icono ni handle de Instagram. La figura del hero pasa a proporción 360/262 para mostrar el recorte entero."
+  - "Resultados: zen-res-03.jpg → zen-res-03-limpio.jpg (185x175, recorte de Muse 45,5-230,180 de foto-03); fuera el bloque de texto y los iconos laterales."
+  - "Sin más cambios: textos, precios, marca de agua y sello quedan como en iteración 2. Peso 245 KB."
