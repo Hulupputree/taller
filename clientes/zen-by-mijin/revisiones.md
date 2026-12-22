@@ -35,3 +35,13 @@ Recortes limpios ya subidos a `assets/derivados/` (solo recorte de fotos reales,
 3. Sin tocar nada más: textos, precios, marca de agua y resto aprobado en iteración 2 quedan como están. Subir `estado.yml` a iteración 3.
 
 Con eso la pieza queda lista para verificación visual de Muse y envío tras el ok de Huluppu.
+
+## Verificación visual iteración 3
+
+Verificada por Muse el 2026-12-22 con render real en móvil 390×844 (primer pantallazo y página completa) y escritorio 1280×900. Veredicto: aprobada, lista para DM tras el ok final de Huluppu sobre captura y mensaje.
+
+- Hero limpio: ya no se ven el icono ni el handle de Instagram en la esquina superior derecha, en móvil ni en escritorio; el cabello liso es el protagonista y titular y CTA «Pedir valoración» entran en el primer pantallazo.
+- Resultados: la foto central («Cabello largo liso») ya es solo la melena, sin bloque de texto de redes ni iconos laterales; las otras dos siguen limpias.
+- Resto aprobado intacto: alisado coreano «180-280 € · promoción observada, según largo y densidad, por confirmar», balayage y babylights desde 200 € por confirmar, corte desde 25 € y valoración 10 € como constan en la ficha.
+- Marca de agua diagonal «Diseño preliminar · Huluppu» visible sin tapar contenido; sello compacto sin tapar el CTA ni los precios.
+- Sin nota de Google como reclamo, sin horarios, dirección exacta, teléfono ni email; solo zona Alcaravaneras / Centro y CTA a ig.me. Booksy solo como reserva.
