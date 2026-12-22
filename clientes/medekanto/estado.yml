@@ -1,0 +1,29 @@
+slug: medekanto
+estado: revision
+iteracion: 1
+generado: 2026-12-22
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 805
+fuentes:
+  - "Cormorant Garamond 400-600 (normal + italic) incrustada"
+  - "Inter 400-600 incrustada"
+imagenes:
+  - {archivo: assets/logo.jpg, uso: cabecera, nota: "monograma MK dorado sobre negro real; 46 px"}
+  - {archivo: assets/foto-01.jpg, uso: hero}
+  - {archivo: assets/foto-07.jpg, uso: seccion-la-mesa}
+  - {archivo: assets/foto-06.jpg, uso: seccion-la-mesa}
+  - {archivo: assets/foto-10.jpg, uso: seccion-carta}
+  - {archivo: assets/foto-08.jpg, uso: seccion-carta}
+  - {archivo: assets/derivados/cocktail.jpg, uso: seccion-vinos, nota: "derivado de assets/foto-03.jpg recortado 80,560-680,1160 (600x600) para dejar fuera el texto quemado; original intacto"}
+decisiones:
+  - "Hero partido: texto sobre tinta a la izquierda (CTA dorado) y foto-01 del interior a la derecha; en móvil foto arriba y bloque oscuro debajo."
+  - "Cata 55 €/persona marcada «por confirmar»; carta, afterwork y reservas con «—» y nota única de precios."
+  - "Reservas: se enuncia la integración con su sistema actual sin sustituirlo; carta y reserva directas, sin Linktree."
+  - "Sin reseñas en el diseño (no confirmadas) y sin mostrar ticket medio."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» #8C7A5E al 0,18 + sello compacto 9,5 px / 0,88"
+pendiente_confirmar:
+  - "Precios de carta, afterwork y cata (55 €/persona por confirmar)"
+  - "Horarios, dirección exacta y teléfono no constan"
+revision_muse: pendiente
