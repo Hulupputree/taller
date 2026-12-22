@@ -1,0 +1,61 @@
+slug: studio-25-by-fiore
+nombre: "Studio 25 by Fiore"
+sector: "Centro de estética y belleza"
+zona: "Santa Catalina-Canteras, Las Palmas de Gran Canaria"
+web_actual: "Sin web propia localizada; solo Booksy, Facebook y WhatsApp"
+contacto:
+  persona: ""
+  dm: "Instagram @studio25byfiore"
+idioma: es
+
+marca:
+  colores:
+    primario: "#D6336C"
+    tinta: "#241018"
+    fondo: "#FFF7FA"
+  fuentes: []
+  logo: assets/logo.jpg
+  claim: "Estética facial y corporal en Las Palmas"
+
+servicios:
+  - nombre: "Limpieza facial profunda + radiofrecuencia"
+    descripcion: "Tratamiento facial personalizado según las necesidades de cada piel."
+    precio: "95 € por confirmar"
+  - nombre: "Tratamientos corporales"
+    descripcion: "Sesiones corporales y bonos desde 6 sesiones, según valoración previa."
+    precio: "65-70 €/sesión por confirmar"
+  - nombre: "Pestañas y cejas"
+    descripcion: "Extensiones de pestañas, lifting y diseño de cejas."
+    precio: "por confirmar"
+  - nombre: "Uñas y masajes"
+    descripcion: "Manicura, pedicura y masajes corporales."
+    precio: "por confirmar"
+
+textos:
+  portada_titulo: "Tu piel, cuidada en Las Palmas"
+  portada_entrada: "Facial, corporal, pestañas y cejas con cita previa y trato personalizado."
+  sobre: "Studio 25 by Fiore es un centro de estética en la zona de Santa Catalina-Canteras, con tratamientos faciales y corporales, pestañas, cejas, uñas y masajes. En Booksy suma 5,0 con cientos de reseñas."
+  cta: "Pedir cita"
+
+fotos:
+  - archivo: assets/foto-01.jpg
+    pie: "Equipo del estudio con rótulo neón Studio25 by Fiore"
+    uso: portada
+  - archivo: assets/foto-02.jpg
+    pie: "Clienta tras tratamiento facial"
+    uso: seccion-facial
+  - archivo: assets/foto-03.jpg
+    pie: "Detalle de pestañas y cejas"
+    uso: galeria
+  - archivo: assets/foto-04.jpg
+    pie: "Tratamiento facial en cabina"
+    uso: seccion-tratamientos
+  - archivo: assets/foto-05.jpg
+    pie: "Detalle de cejas y pestañas"
+    uso: galeria
+  - archivo: assets/foto-06.jpg
+    pie: "Resultado de diseño de cejas"
+    uso: galeria
+
+notas_muse: "Diseño preliminar premium, móvil primero, marca de agua diagonal suave «Diseño preliminar · Huluppu» visible sin tapar el contenido y sello en esquina legible sin solapar el CTA. No inventar precios, horarios ni datos: lo que no conste en la ficha va «por confirmar» en una sola nota. CTA genérico a Instagram (ig.me) sin teléfono, email ni dirección exacta (repo público). Fotos reales del negocio, nada generado; originales sin tocar, recortes solo en assets/derivados/. Hero con titular y CTA en el primer pantallazo móvil. Sin promesas de resultados (celulitis, flacidez, lifting): copy prudente, valoración previa. Revisar fotos sin texto quemado; los primeros planos de cejas/pestañas usarlos pequeños en galería, nunca dominando la portada. Gancho enero: que quien busca facial/corporal en Las Palmas los encuentre en Google, no solo dentro de Booksy. Logo: foto de perfil no descargable (403); assets/logo.jpg es foto real del equipo con el rótulo neón Studio25 by Fiore, usar el nombre en tipografía premium y el neón como acento, no como logotipo vectorial."
+estado: ficha
