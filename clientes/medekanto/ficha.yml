@@ -1,0 +1,61 @@
+slug: medekanto
+nombre: "Medekanto"
+sector: "Restaurante: tapas, vinos y cocina canaria"
+zona: "Las Canteras / La Puntilla, Las Palmas de Gran Canaria"
+web_actual: "Sin dominio propio; su «web» es Linktree (carta) y widget de reservas AgoraPOS"
+contacto:
+  persona: ""
+  dm: "Instagram @medekanto"
+idioma: es
+
+marca:
+  colores:
+    primario: "#C08A3E"
+    tinta: "#141210"
+    fondo: "#FAF6EF"
+  fuentes: []
+  logo: assets/logo.jpg
+  claim: "Tapas, vinos y cocina con alma canaria junto a Las Canteras"
+
+servicios:
+  - nombre: "Carta"
+    descripcion: "Tapas y platos de cocina canaria creativa para compartir."
+    precio: "por confirmar"
+  - nombre: "Vinos y catas"
+    descripcion: "Bodega cuidada y cata-evento."
+    precio: "cata 55 €/persona por confirmar"
+  - nombre: "Afterwork"
+    descripcion: "Cócteles junto a Las Canteras."
+    precio: "por confirmar"
+  - nombre: "Reservas"
+    descripcion: "Reserva de mesa integrando su sistema actual, sin sustituirlo."
+    precio: "por confirmar"
+
+textos:
+  portada_titulo: "Cocina canaria junto a Las Canteras"
+  portada_entrada: "Tapas, vinos y platos para compartir a dos pasos de la playa."
+  sobre: "Medekanto es un restaurante junto a Las Canteras con tapas, vinos y cocina con alma canaria: ceviche, vieiras, canelón y una bodega que marca la diferencia."
+  cta: "Reservar mesa"
+
+fotos:
+  - archivo: assets/foto-01.jpg
+    pie: "Interior del restaurante y barra de vinos"
+    uso: portada
+  - archivo: assets/foto-06.jpg
+    pie: "Plato de carne con papas en mesa"
+    uso: seccion-carta
+  - archivo: assets/foto-07.jpg
+    pie: "Ceviche con tostones"
+    uso: seccion-carta
+  - archivo: assets/foto-08.jpg
+    pie: "Saam en hoja con salsa"
+    uso: galeria
+  - archivo: assets/foto-10.jpg
+    pie: "Tabla de quesos"
+    uso: seccion-vinos
+  - archivo: assets/foto-03.jpg
+    pie: "Cóctel afterwork, lleva texto quemado: recortar derivado a la copa o usar pequeña"
+    uso: seccion-afterwork
+
+notas_muse: "Diseño preliminar premium, móvil primero, marca de agua diagonal suave «Diseño preliminar · Huluppu» visible sin tapar el contenido y sello en esquina legible sin solapar el CTA. No inventar precios, horarios ni datos: lo que no conste en la ficha va «por confirmar» en una sola nota. CTA genérico a Instagram (ig.me) sin teléfono, email ni dirección exacta (repo público). Fotos reales del negocio, nada generado; originales sin tocar, recortes solo en assets/derivados/. Hero con titular y CTA en el primer pantallazo móvil. Ticket medio orientativo 40 €/persona según investigación, no mostrarlo como precio cerrado. No usar nota de reseñas en el diseño (sin confirmar). La web integra su sistema de reservas AgoraPOS, no lo sustituye; carta y reserva directas sin Linktree, sección de catas. Logo: assets/logo.jpg es el monograma MK dorado sobre negro real del negocio."
+estado: ficha
