@@ -1,0 +1,29 @@
+slug: studio-25-by-fiore
+estado: revision
+iteracion: 1
+generado: 2026-12-22
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 356
+fuentes:
+  - "Playfair Display 400-700 (normal + italic) incrustada"
+  - "Inter 400-600 incrustada"
+imagenes:
+  - {archivo: assets/foto-01.jpg, uso: seccion-el-estudio, nota: "foto real del equipo con el rótulo neón; logo.jpg es la misma foto, no se usa como logotipo"}
+  - {archivo: assets/foto-04.jpg, uso: seccion-el-estudio, nota: "pequeña, 190 px máx."}
+  - {archivo: assets/foto-02.jpg, uso: galeria}
+  - {archivo: assets/foto-03.jpg, uso: galeria}
+  - {archivo: assets/foto-05.jpg, uso: galeria}
+  - {archivo: assets/foto-06.jpg, uso: galeria}
+decisiones:
+  - "Sin logotipo vectorial: el nombre va en Playfair Display y el neón se usa como acento (glow rosa en el hero y en el cierre)."
+  - "Hero tipográfico oscuro con el titular y el CTA en el primer pantallazo; sin foto de cejas/pestañas dominando portada."
+  - "Tratamientos: 95 € y 65-70 €/sesión como constan; pestañas y uñas con «—» y una sola nota «Precios por confirmar». Copy prudente: valoración previa, sin prometer resultados."
+  - "Booksy 5,0 con cientos de reseñas citado en el texto sobre el estudio (consta en la ficha)."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» #9A6E80 al 0,18 + sello compacto 9,5 px / 0,88"
+pendiente_confirmar:
+  - "Precios de pestañas, cejas, uñas y masajes; confirmación de 95 € y 65-70 €"
+  - "Logo vectorial real (el logo.jpg es la foto del equipo con el neón)"
+  - "Horarios, dirección exacta y teléfono no constan"
+revision_muse: pendiente
