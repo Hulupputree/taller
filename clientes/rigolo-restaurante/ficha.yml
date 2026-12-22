@@ -1,0 +1,58 @@
+slug: rigolo-restaurante
+nombre: "Rígolo"
+sector: "Restaurante italiano-canario"
+zona: "Triana, Las Palmas de Gran Canaria"
+web_actual: "Sin dominio propio; su «página oficial» es CoverManager y la bio enlaza a Google Maps"
+contacto:
+  persona: ""
+  dm: "Instagram @rigolorestaurante"
+idioma: es
+
+marca:
+  colores:
+    primario: "#A85B2A"
+    tinta: "#221610"
+    fondo: "#FBF5EC"
+  fuentes: []
+  logo: assets/logo.jpg
+  claim: "Raíces italianas y canarias · Bib Gourmand 2027"
+
+servicios:
+  - nombre: "Carta"
+    descripcion: "Pasta fresca, pizzas artesanas y charcutería italiana selecta con producto canario."
+    precio: "por confirmar"
+  - nombre: "Menús de grupo"
+    descripcion: "Celebraciones y grupos con reservado."
+    precio: "43/50/55 € por persona por confirmar"
+  - nombre: "Reservas"
+    descripcion: "Reserva de mesa integrando CoverManager, sin sustituirlo."
+    precio: "por confirmar"
+
+textos:
+  portada_titulo: "La trattoria de la nonna en Triana"
+  portada_entrada: "Pasta fresca, charcutería italiana y producto canario. Bib Gourmand 2027."
+  sobre: "Rígolo fusiona la tradición italiana con el producto local en pleno Triana: pastas frescas, pizzas artesanas y una charcutería selecta de embutidos y quesos importados."
+  cta: "Reservar mesa"
+
+fotos:
+  - archivo: assets/foto-03.jpg
+    pie: "Pasta fresca con ragú"
+    uso: portada
+  - archivo: assets/foto-04.jpg
+    pie: "Pasta con verduras y queso"
+    uso: seccion-carta
+  - archivo: assets/foto-06.jpg
+    pie: "Bocados en tabla larga en mesa"
+    uso: galeria
+  - archivo: assets/foto-08.jpg
+    pie: "Pasta rellena con salsa verde"
+    uso: seccion-carta
+  - archivo: assets/foto-07.jpg
+    pie: "Postre con frutas"
+    uso: galeria
+  - archivo: assets/foto-02.jpg
+    pie: "Fachada y terraza en Triana"
+    uso: seccion-el-local
+
+notas_muse: "Diseño preliminar premium, móvil primero, marca de agua diagonal suave «Diseño preliminar · Huluppu» visible sin tapar el contenido y sello en esquina legible sin solapar el CTA. No inventar precios, horarios ni datos: lo que no conste en la ficha va «por confirmar» en una sola nota. CTA genérico a Instagram (ig.me) sin teléfono, email ni dirección exacta (repo público). Fotos reales del negocio, nada generado; originales sin tocar, recortes solo en assets/derivados/. Hero con titular y CTA en el primer pantallazo móvil. Momento Bib Gourmand 2027 (ya en su bio) sin web que capture esas búsquedas: ese es el gancho. Ticket 30-50 €/persona orientativo según guías, no mostrarlo como precio cerrado. Instagram poco activo: nada que dependa de respuesta inmediata en el diseño. Logo: assets/logo.jpg es el rótulo real RÍGOLO 18/70 de la fachada; usar el nombre en tipografía premium con ese aire."
+estado: ficha
