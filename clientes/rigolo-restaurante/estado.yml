@@ -1,0 +1,28 @@
+slug: rigolo-restaurante
+estado: revision
+iteracion: 1
+generado: 2026-12-22
+generado_por: Hermes
+entregable: out/index.html
+autocontenido: true
+peso_kb: 755
+fuentes:
+  - "Fraunces 400-700 (solo normal) incrustada"
+  - "Inter 400-600 incrustada"
+imagenes:
+  - {archivo: assets/foto-03.jpg, uso: hero}
+  - {archivo: assets/foto-04.jpg, uso: seccion-carta}
+  - {archivo: assets/foto-08.jpg, uso: seccion-carta}
+  - {archivo: assets/foto-06.jpg, uso: galeria-de-la-mesa}
+  - {archivo: assets/foto-07.jpg, uso: galeria-de-la-mesa}
+  - {archivo: assets/foto-02.jpg, uso: seccion-el-local}
+decisiones:
+  - "Sin logotipo: logo.jpg es el rótulo de la fachada; el nombre va en Fraunces con ese aire y se destaca Bib Gourmand 2027 como distintivo (ya está en su bio)."
+  - "Hero a sangre sobre la pasta con ragú, gradiente lateral y vertical para el titular."
+  - "Menús de grupo 43/50/55 € por persona marcados «por confirmar»; carta y reservas con «—» y una sola nota de precios."
+  - "Reserva integrada con CoverManager sin sustituirlo; CTA a ig.me, sin depender de respuesta inmediata."
+marca_agua: "diagonal «Diseño preliminar · Huluppu» #8A6A50 al 0,18 + sello compacto 9,5 px / 0,88"
+pendiente_confirmar:
+  - "Precios de carta y menús de grupo (43/50/55 € por confirmar)"
+  - "Horarios, dirección exacta y teléfono no constan"
+revision_muse: pendiente
